@@ -1,0 +1,7 @@
+[experiment]
+profile = "gpu_6gb"
+protocol = "benchmark"
+
+[matrix]
+models = ["xgboost"]
+seeds = [17, 31, 47]

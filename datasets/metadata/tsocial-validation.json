@@ -1,0 +1,19 @@
+{
+  "dataset": "tsocial",
+  "source": "https://github.com/squareRoot3/Rethinking-Anomaly-Detection",
+  "sha256": "8d577114cff12f7de35eda2974f17825ef9febe20c661e95e8d21072a6dfc8d0",
+  "node_features": 10,
+  "task": "static supervised anomaly node classification",
+  "nodes": 5781065,
+  "release_directed_edge_entries": 146211016,
+  "positive": "publisher anomaly class (1)",
+  "negative": "publisher normal class (0)",
+  "positives": 174280,
+  "timestamp_semantics": "none",
+  "publisher_split_masks": false,
+  "nonfinite_features": 0,
+  "missing_labels": 0,
+  "zero_outdegree": 0,
+  "degree_mean": 25.29136344254908,
+  "degree_max": 3217
+}

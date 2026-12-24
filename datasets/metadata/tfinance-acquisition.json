@@ -1,0 +1,23 @@
+{
+  "dataset": "tfinance",
+  "archive": "dataset-20261223T060908Z-1-001.zip",
+  "archive_bytes": 822433356,
+  "archive_sha256": "ef6b479b37a5a9eab2dd59648117df9630959f0c142451fc240e621f09fda148",
+  "archive_inventory": {
+    "dataset/tfinance.zip": {
+      "bytes": 78068255,
+      "crc32": "16508958"
+    },
+    "dataset/tsocial.zip": {
+      "bytes": 744239223,
+      "crc32": "be88e801"
+    }
+  },
+  "nested_archive": {
+    "sha256": "0a0091978425a0e9f1cd0e001240517ecd786344bd580c2bd00ef32ad1c80475",
+    "member_crc32": "9f520502"
+  },
+  "file": "datasets/raw/tfinance/tfinance",
+  "bytes": 682904644,
+  "sha256": "b7d853ec4079e9f7137c03f78a044b1c33d0ff5ed6caa297b895542a7c8e3700"
+}

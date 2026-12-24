@@ -1,0 +1,874 @@
+{
+  "release": "v0.1.0-alpha",
+  "python_distribution_version": "0.1.0a0",
+  "license": "MIT",
+  "status": "local source candidate pending approval",
+  "manifest_self_hash_excluded": true,
+  "text_hash_line_endings": "LF",
+  "scope": "Code, configuration, aggregate benchmark summaries and synthetic fixture screenshots",
+  "excluded": [
+    "raw and processed research records",
+    "trained checkpoints and predictions",
+    "private review state and logs",
+    "environments and third-party dependencies"
+  ],
+  "file_count": 171,
+  "total_bytes": 1243765,
+  "files": [
+    {
+      "path": ".dockerignore",
+      "bytes": 264,
+      "sha256": "1a52bba70986432a8f072169190748c57ff2a5f8ccb786b8a582cd5440d14650"
+    },
+    {
+      "path": ".env.example",
+      "bytes": 245,
+      "sha256": "2b97d5f53368daa105e5dcc5b22cf4547c382d72de464da6b4719506133ca0ad"
+    },
+    {
+      "path": ".gitattributes",
+      "bytes": 41,
+      "sha256": "71a71349eb3da4adf5c7d1ef6b6f42167dd520ab50f8c59ddf7d0d59b3e7d88e"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "bytes": 1126,
+      "sha256": "14d9503ac52e93321c7f3f84cdfd88a0c66b503be7a211e3f3e3c6c54f1b339a"
+    },
+    {
+      "path": ".github/workflows/release-validation.yml",
+      "bytes": 2373,
+      "sha256": "1335985053c0520b7c41201b21c3e757605448f794da652b75c6945b1286f076"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 546,
+      "sha256": "617ce89b53f3152d65af5fafa6aa6b62a08184f49a33a57f2b81a1fd44b8205d"
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "bytes": 155,
+      "sha256": "9ea0db5702af42c274de503534402e7b6aa462e19424ac733558b6c853f9f177"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 963,
+      "sha256": "f0aefa23ec8899d35d52a8543eedad3747e6a709010aeed2a79c545840112804"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 249,
+      "sha256": "f7f7642adda30e1f21d81cc3eb943507b27407d04c6b7283b676fe1ecb6bb51d"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 596,
+      "sha256": "662913bb8ac8dc750f06637eb90e41bb4ecb51f5acd99671300c7574b9756ea8"
+    },
+    {
+      "path": "DATASETS.md",
+      "bytes": 6613,
+      "sha256": "570480f9aba65d662b226b356220a3624d59c90265914b6d35fd36187ddad542"
+    },
+    {
+      "path": "DATA_PRIVACY.md",
+      "bytes": 720,
+      "sha256": "1e7ca29c5c63f49992abbf7bbb747a9ee6b69dc389c5b158dcff4fbb796e335b"
+    },
+    {
+      "path": "DATA_VALIDATION_REPORT.md",
+      "bytes": 5212,
+      "sha256": "3c21532c0fd50b12d2e1e921af8b83920de6e39255b97bc752ed4704d4107892"
+    },
+    {
+      "path": "DEVELOPMENT_PLAN.md",
+      "bytes": 1942,
+      "sha256": "c109578aab8d749d8fb95738c1c1a050fb570fad9a5f8abbf6956c0867d51c06"
+    },
+    {
+      "path": "ENVIRONMENT_REPORT.md",
+      "bytes": 2369,
+      "sha256": "5d8e1aae3dbd38641e208c8c31e823eaaba41882055a60b95624eb4d8b723480"
+    },
+    {
+      "path": "ETHICS_AND_LIMITATIONS.md",
+      "bytes": 1700,
+      "sha256": "f0fd187c7abb27fb900218206ed395bdd5d9f2acbe5b9d6818fea1611993e76c"
+    },
+    {
+      "path": "EXPERIMENT_PROTOCOL.md",
+      "bytes": 6392,
+      "sha256": "2a9baef6c7fa989f018608343ab266c9ed9e9366044965e0a869db2bb3d6bf76"
+    },
+    {
+      "path": "EXPERIMENT_REPORT.md",
+      "bytes": 5079,
+      "sha256": "5996e09185eb02a27754e4b2f0cffacf495524bca0949bd9bcb6d7b93f918b89"
+    },
+    {
+      "path": "FINAL_RESEARCH_REPORT.md",
+      "bytes": 12728,
+      "sha256": "def9f5735aef336e54aa743435be30079067a66c867aa08211cfc9b488e5e1dc"
+    },
+    {
+      "path": "GITHUB_READINESS_REPORT.md",
+      "bytes": 4718,
+      "sha256": "3dc4a941e363176636cdd4e4038798c4c29cdd3665858a0022a04cc9b391ffe6"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1075,
+      "sha256": "37dc4a389204b555cc6e33cc1115c4343016f264a12c4ae4f17b9e47c2571f48"
+    },
+    {
+      "path": "MODEL_CARD.md",
+      "bytes": 1990,
+      "sha256": "f45602f712077f68bf14d1f32cb2093bf7dfc32ac019386a77a16df19fb66bd0"
+    },
+    {
+      "path": "PERFORMANCE_BENCHMARK_REPORT.md",
+      "bytes": 3479,
+      "sha256": "46f2f83e00f82533e102e073f9a0fd5d66726a7fc84c77a05d3a2ea013020aa4"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 7902,
+      "sha256": "9ed873c6fa6a15ce287e535686b4ce3fe69331fe1e76ca5aeefb9478adbd01ee"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5134,
+      "sha256": "72543fab3416929bf500b57cf649f37113a75f6b0ebf26577f692371db68329a"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 1931,
+      "sha256": "513709c32ac53c8d4e608bd4dbdc01664b5d62a1a5fe7cac5a1f567868f37573"
+    },
+    {
+      "path": "TEMPORAL_LEAKAGE_AUDIT.md",
+      "bytes": 6041,
+      "sha256": "1ee974140b3d05dac70120b687ee11c811b2bdf1efcb7d3395f05a79033a5360"
+    },
+    {
+      "path": "api/__init__.py",
+      "bytes": 37,
+      "sha256": "5351e9be3796dd760afe1428134427888979edd7b871ad867639db54b8045ad1"
+    },
+    {
+      "path": "api/ibm_batches.py",
+      "bytes": 7278,
+      "sha256": "ed917d4f0098c3820668ee2146bb5c9c8b4bcad17988ebb5c6c074fafbe164d0"
+    },
+    {
+      "path": "api/main.py",
+      "bytes": 14955,
+      "sha256": "939c055461272e9002c6f405ef352ab9aba210d9b58ae7da4f4ea14531e3b45d"
+    },
+    {
+      "path": "api/uploads.py",
+      "bytes": 3449,
+      "sha256": "85054c193f3968825901fe6c2013d2b18f144f8caff7a613b5c30c1504ff9da2"
+    },
+    {
+      "path": "api/wallets.py",
+      "bytes": 2073,
+      "sha256": "6cd1dc257786cd6775f12a42d1e94c6c50fb405c7c820b99f262254a4a63252e"
+    },
+    {
+      "path": "argus/__init__.py",
+      "bytes": 73,
+      "sha256": "f99ec8219f87650da9423f435669de46aebc7eda1d36ce8cdf061501777a402d"
+    },
+    {
+      "path": "argus/benchmark.py",
+      "bytes": 3517,
+      "sha256": "ca21d8c1d700f74c9146b2b4b70b08ebd84caa63c0c6f33cc53207c80a26b546"
+    },
+    {
+      "path": "argus/calibration.py",
+      "bytes": 896,
+      "sha256": "5c8b2bb6aef302f48176d71ddc01ed77b2958232c6ec6ac04186328eb700985f"
+    },
+    {
+      "path": "argus/causal.py",
+      "bytes": 1385,
+      "sha256": "0754269a5f9e0a756832b122c4ba56e711e5df55788ada4ad63ce3dc19232789"
+    },
+    {
+      "path": "argus/cli.py",
+      "bytes": 7273,
+      "sha256": "4f38d81c676dcfd6f81c70397af15350cd598f81e1132fd754da25dba493a25a"
+    },
+    {
+      "path": "argus/config.py",
+      "bytes": 3710,
+      "sha256": "47dd8316a5ec8e56a2ecb0fd22b207fb6dbd99a06a5fe044390506ca4aaa4db1"
+    },
+    {
+      "path": "argus/continual.py",
+      "bytes": 8444,
+      "sha256": "432287e77ecad3369e368e0b0d885ee9de939bf158218e573c8b468767fb05e0"
+    },
+    {
+      "path": "argus/data/__init__.py",
+      "bytes": 60,
+      "sha256": "03bb86fe318d1fb40b38660c13cb5fee217917adff3e7b72a0dedab8a3b02d29"
+    },
+    {
+      "path": "argus/data/adapters/__init__.py",
+      "bytes": 1405,
+      "sha256": "64df8bfbfa984db9b1ab2ee75f16ba66408474cb787d1fc993664266dfcf3ec5"
+    },
+    {
+      "path": "argus/data/adapters/dgraph_fin.py",
+      "bytes": 3681,
+      "sha256": "9a16d836f57cd96bab514ada7807aafd73c7a0919ed53a470b5b489c738c05a3"
+    },
+    {
+      "path": "argus/data/adapters/elliptic.py",
+      "bytes": 7564,
+      "sha256": "63b72455645bc5cc27fcfb2fe3ef7af1a8f127c6fb1135fc5e8f43e298898001"
+    },
+    {
+      "path": "argus/data/adapters/elliptic_plus.py",
+      "bytes": 8549,
+      "sha256": "d2c05814609370314ead0dd517a40f67fb065a005f9e009bdbe6b2fa5935e0b8"
+    },
+    {
+      "path": "argus/data/adapters/ibm_aml.py",
+      "bytes": 6552,
+      "sha256": "c33312a17b49f23adaf05fff46641aee06e40f6fd33aef76b915e181a3987867"
+    },
+    {
+      "path": "argus/data/adapters/t_graph.py",
+      "bytes": 6110,
+      "sha256": "e87f9598ed2b2922cfa8d6acab79b0f2c4b83773ea0de8bfda5b121eb5e3d463"
+    },
+    {
+      "path": "argus/data/fixtures.py",
+      "bytes": 1436,
+      "sha256": "ed516cb2461bed5f06b8a22bca03f2f90713ef6378162336e81669ced8ab8700"
+    },
+    {
+      "path": "argus/doctor.py",
+      "bytes": 2202,
+      "sha256": "9dab2273d680e6eb774c802320f5ac804ace8ba6f9e663d295ace2fd7e32a6f8"
+    },
+    {
+      "path": "argus/elliptic_plus_graph.py",
+      "bytes": 4163,
+      "sha256": "5a31ed5baa6f7dfc7891b55ef44171a27593ae82e70bd847ae0cdf6fcc881c1d"
+    },
+    {
+      "path": "argus/evaluation.py",
+      "bytes": 3370,
+      "sha256": "307bffa54488bb2d4f896d549c4907bbaa202cdd88a734de6b80d409d5407944"
+    },
+    {
+      "path": "argus/graph/__init__.py",
+      "bytes": 1005,
+      "sha256": "91608d13b03402797982d751883b1c03a664cb12be8d3342b66a5bd87bc23b87"
+    },
+    {
+      "path": "argus/holdout.py",
+      "bytes": 483,
+      "sha256": "cd0bdd72cd2d4b2f784456edc087318fb4f385b9390c95f88c5eedc0079daa29"
+    },
+    {
+      "path": "argus/ibm_registry.py",
+      "bytes": 4854,
+      "sha256": "fa833bff493ff10bbf2d2b054080642b04c04dd5d5cf7a4f5b47fcb8c3fcc563"
+    },
+    {
+      "path": "argus/ibm_scoring.py",
+      "bytes": 7065,
+      "sha256": "13bac9aa492538354ec43c0790554dffb33ea0716ae70f616a46451db936f97c"
+    },
+    {
+      "path": "argus/independent.py",
+      "bytes": 3591,
+      "sha256": "483ec680b7c2595cd9db91145287192e2e313a73eaa7e0b0ea9c688b34adb248"
+    },
+    {
+      "path": "argus/inference.py",
+      "bytes": 13091,
+      "sha256": "ef59717eab70ccf856f99c46fa27b057106a49e64abd9928c611ca33dc8cb45c"
+    },
+    {
+      "path": "argus/models/__init__.py",
+      "bytes": 750,
+      "sha256": "0f42a8b30032eabace31be98d2f6f4c3e2044c991b6b110f3d677fe96d0cedc8"
+    },
+    {
+      "path": "argus/models/autoencoder.py",
+      "bytes": 2318,
+      "sha256": "ebd66d36112a58c8d0496f854007fb2170503e27c2da6751ec0e02262d6f015d"
+    },
+    {
+      "path": "argus/models/baselines.py",
+      "bytes": 3537,
+      "sha256": "f8de665c7427422a21546b8f34a08cdfaa2c46a372a361ab485eaa2e61c7755c"
+    },
+    {
+      "path": "argus/models/graph_models.py",
+      "bytes": 9338,
+      "sha256": "554fbd4940fca24e000457b7ace16df80796361b07714ca4b48551403ecc4ecc"
+    },
+    {
+      "path": "argus/models/native_graph.py",
+      "bytes": 3321,
+      "sha256": "b3919ad54ed31ffc9bccc45b17953ffb756db3b059333c99ac2adcb5b6867f65"
+    },
+    {
+      "path": "argus/resources.py",
+      "bytes": 2359,
+      "sha256": "dfe19d2e37adfc0da847512afe688e3a30f8d230203d6d96462e1295feca042b"
+    },
+    {
+      "path": "argus/streaming.py",
+      "bytes": 4930,
+      "sha256": "86855a67f4d17455e08ee06d185da4484f2207a54c7b62ec3c4a8ea64b525da1"
+    },
+    {
+      "path": "argus/training.py",
+      "bytes": 13369,
+      "sha256": "d61d73c2b06cc4036391a370b2be5f136dabbc8fb49e89e7f038835abc1d3d1b"
+    },
+    {
+      "path": "argus/utils.py",
+      "bytes": 746,
+      "sha256": "bcc4ffe2d728a50ad8e3f36997dbab408bd4d8e8208383c58c10f342360abbbf"
+    },
+    {
+      "path": "configs/experiments/baseline.toml",
+      "bytes": 126,
+      "sha256": "ab4a466b1a973e51e7cc736b636ae6d9d8eb8c1dc513debf58034a9993334b98"
+    },
+    {
+      "path": "configs/experiments/elliptic/ablations.toml",
+      "bytes": 513,
+      "sha256": "52ec777647ce6f4f2d5e0d94538d371d921938c7cfc6349fe1b5b58434dc8739"
+    },
+    {
+      "path": "configs/experiments/elliptic/holdout_freeze.md",
+      "bytes": 2414,
+      "sha256": "ecdcb9bafd169a4911141221f98e5a0a2874aae8f400429b8141502b3c2d4415"
+    },
+    {
+      "path": "configs/experiments/elliptic/pilot.toml",
+      "bytes": 81,
+      "sha256": "5188cf7bc18ce3cf903f0bdf25549c0b46d3408489d2ceccf73c8e3ca1daaf4e"
+    },
+    {
+      "path": "configs/experiments/elliptic/prospective_cpu.toml",
+      "bytes": 169,
+      "sha256": "020845d46b2c51d03a3d860c34f357f880c75484d7a0c287c49f36deb96e8315"
+    },
+    {
+      "path": "configs/experiments/elliptic/prospective_gpu.toml",
+      "bytes": 170,
+      "sha256": "60e6290bd619a02374dabdadfee13e3021126fdc8cca752963d5c9c5b226d252"
+    },
+    {
+      "path": "configs/experiments/elliptic/prospective_xgboost.toml",
+      "bytes": 110,
+      "sha256": "452166294a2f00586a4755fcf3e66c446dc46f5bb3ffcacae1f2725867c30a68"
+    },
+    {
+      "path": "configs/experiments/elliptic/retrospective_cpu.toml",
+      "bytes": 167,
+      "sha256": "2992967bcca1a5210d2b0326630272acdf7b57a2172af612207249fc9095e089"
+    },
+    {
+      "path": "configs/experiments/elliptic/retrospective_gpu.toml",
+      "bytes": 168,
+      "sha256": "5c83b7754213df4e76455d33e4e0a84ccefed83546332b1a5814449e880f42b1"
+    },
+    {
+      "path": "configs/experiments/elliptic/retrospective_xgboost.toml",
+      "bytes": 108,
+      "sha256": "170f97ba8df21ce6ce8b082a38fc26d103c40e610f3d74bcefbc2e95fe5d8c96"
+    },
+    {
+      "path": "configs/experiments/elliptic/self_supervised_validation.toml",
+      "bytes": 294,
+      "sha256": "256d63d7444411fed44a0912ee29f41e68468df9a60fdc732b1514f67ed5e177"
+    },
+    {
+      "path": "configs/experiments/fixture.toml",
+      "bytes": 146,
+      "sha256": "79affd586cd3ade76cdcfa2ddd7291537990995ccfe5fe2e1242195f192a301a"
+    },
+    {
+      "path": "configs/experiments/fixture_benchmark.toml",
+      "bytes": 220,
+      "sha256": "4fcdefce37bceef7eba8f537c95c276428696c37d604d1c0fbd238bc3cbef2c6"
+    },
+    {
+      "path": "configs/experiments/fixture_classical.toml",
+      "bytes": 231,
+      "sha256": "b43fc191615536185ea278615cf280aa62cf75519d0221a2ff09386d3fe3be75"
+    },
+    {
+      "path": "configs/experiments/fixture_gpu.toml",
+      "bytes": 249,
+      "sha256": "a4e9f7f0deaf0e274d2fc434aad5636cb33530de70af67714ed4c0233cc10992"
+    },
+    {
+      "path": "configs/experiments/fixture_pyg.toml",
+      "bytes": 246,
+      "sha256": "65ab8e2d6d7551554d70d6b41870e1a6c46a8ce5671e82a2ad1073bbc5039307"
+    },
+    {
+      "path": "configs/experiments/ibm_phase2.toml",
+      "bytes": 449,
+      "sha256": "c04552ffdadca3ea694eb1b1bbf96a6c250453546a9ad8561ca73d080eb32935"
+    },
+    {
+      "path": "configs/experiments/temporal.toml",
+      "bytes": 136,
+      "sha256": "e1eb1013adf614d0f55f34505efcda47b557d716bb3456cc77dd659dbb32aeaf"
+    },
+    {
+      "path": "data_manifest.json",
+      "bytes": 5380,
+      "sha256": "d73ecc456410c648062eafebd00afa3a2cafdb0fd9edf6df9a945319c5c5c8e2"
+    },
+    {
+      "path": "data_manifest_phase2.json",
+      "bytes": 2744,
+      "sha256": "d2cf7a3e679bc5eea2adb2ec0a48d91698347ac630d4e93c2afc83f954da13f0"
+    },
+    {
+      "path": "datasets/metadata/elliptic-plus-acquisition.json",
+      "bytes": 1818,
+      "sha256": "5b4672216566f2414f5dfc3a4e9b908f1320222471dddbede9e85051322c447e"
+    },
+    {
+      "path": "datasets/metadata/elliptic-plus-validation.json",
+      "bytes": 10393,
+      "sha256": "b946d13c1f49abb3fc7b076b0b64aae3ed78b1353778f891f5fc2612b583b6a4"
+    },
+    {
+      "path": "datasets/metadata/ibm-aml-acquisition.json",
+      "bytes": 1984,
+      "sha256": "34cea1d805994d923f2f2174c849ff83d56145bf08d28720eedb1143a35c5527"
+    },
+    {
+      "path": "datasets/metadata/ibm-hi-small-validation.json",
+      "bytes": 1742,
+      "sha256": "444b715f091a4030a7d968536f8aeb33337fa319fb0be8ac2ff294863e1feae0"
+    },
+    {
+      "path": "datasets/metadata/tfinance-acquisition.json",
+      "bytes": 687,
+      "sha256": "9da18f5b0dd03bbb3a4997f5222dd5eaed9badb1094ec909b3f77e040bb50784"
+    },
+    {
+      "path": "datasets/metadata/tfinance-validation.json",
+      "bytes": 696,
+      "sha256": "e40544b4ae60f896be14443cdbbdc7cce8c1d8d68e2d6c56bd551dbbbaa72e69"
+    },
+    {
+      "path": "datasets/metadata/tsocial-acquisition.json",
+      "bytes": 685,
+      "sha256": "8e1c233b0604bedde77743cfa9ed00d17f04f2b3a878495cd0e29b348829483d"
+    },
+    {
+      "path": "datasets/metadata/tsocial-validation.json",
+      "bytes": 639,
+      "sha256": "1feddf9e5ecec7362281d3056f0619306ebaf0e2a75e00120d1d7edc73d7f93a"
+    },
+    {
+      "path": "docker-compose.yml",
+      "bytes": 1028,
+      "sha256": "548ac3d4e6eacd6f1ad6df25d79139a2ffcd77d908727fef1f076bbec2f59712"
+    },
+    {
+      "path": "docs/architecture.md",
+      "bytes": 2410,
+      "sha256": "bfe547f7445343205adbed90b50d195427c6389430c2d1c36b8f6b01ad8833f2"
+    },
+    {
+      "path": "docs/dataset_sources.md",
+      "bytes": 1795,
+      "sha256": "4e97b836660bd7aab84473ea5d0893a2c59f9b0d595d1c0a40f43195adb023e8"
+    },
+    {
+      "path": "docs/elliptic_research_improvement.md",
+      "bytes": 7968,
+      "sha256": "f194a2a907624b48ba0cd5ea4b30d5c42661ca627e3a83e2bb52ab0204de8f4c"
+    },
+    {
+      "path": "docs/elliptic_results.md",
+      "bytes": 8360,
+      "sha256": "40a95169aab650ffebfb55f9f56714d3f80cf1e16dcce30dcd6c860f9d14fa8b"
+    },
+    {
+      "path": "docs/elliptic_runbook.md",
+      "bytes": 2799,
+      "sha256": "cc8054f30e7018f56eb19366bcd74accddf769b7104d3aac722080e007f79e61"
+    },
+    {
+      "path": "docs/independent_validation.md",
+      "bytes": 4192,
+      "sha256": "ea258044fc30261094984784aebb12838cff7f25da26cbaeb819f8e1ff50f585"
+    },
+    {
+      "path": "docs/mathematical_foundations.md",
+      "bytes": 5179,
+      "sha256": "65bdf719e523440606b63f098a970b90be9cdd906289cc871add07f84eaf5d51"
+    },
+    {
+      "path": "docs/release_benchmarks.json",
+      "bytes": 17981,
+      "sha256": "ebc35e8823b20d527b73c33ba09d0224775c8fc5b51e242762c52961e5026a50"
+    },
+    {
+      "path": "docs/reproducing_research.md",
+      "bytes": 6918,
+      "sha256": "a9db5b564c8ccf4668866ee48b09153271aaf5b9da8c5a5375e11d13eba5bdc6"
+    },
+    {
+      "path": "docs/research_report.md",
+      "bytes": 5699,
+      "sha256": "e38ea6a6446b69a5cdb0b4830ef1e1d0b63de86e20e66c391bd59cadb48cfbc9"
+    },
+    {
+      "path": "docs/screenshots/fixture-network.png",
+      "bytes": 150391,
+      "sha256": "032390bb63244c81c1dc8cbc5fc23be5e4d2c3df351a5eee4960a8d09032b15b"
+    },
+    {
+      "path": "docs/screenshots/fixture-overview.png",
+      "bytes": 421454,
+      "sha256": "dc026b044f38d123634358d7b9a70c06f0fce2c2353116d7d25fdb22b4b7f16c"
+    },
+    {
+      "path": "frontend/index.html",
+      "bytes": 343,
+      "sha256": "b4405a09adc66942d369844698c4453b5896ae854520e452e3fc79843b4a07dd"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "bytes": 73218,
+      "sha256": "f5fe4e3d6033a810ae8c5e760b92733c813e18c9f4bbb41a14fe7c84d69da240"
+    },
+    {
+      "path": "frontend/package.json",
+      "bytes": 651,
+      "sha256": "d1822568a4b2e341212648d7b75a1692c679e9d03b4c809fb33fdf78423b4578"
+    },
+    {
+      "path": "frontend/scripts/check-console.mjs",
+      "bytes": 11589,
+      "sha256": "058b4012cd762860437df3abd55cc4521e14f4e2c9bb8b6de29033cf9ff97c95"
+    },
+    {
+      "path": "frontend/src/Analysis.tsx",
+      "bytes": 6712,
+      "sha256": "8bbcf7e901c45c6eedb84b6822c00f65230135278ecf367e2a27570a0f5ac832"
+    },
+    {
+      "path": "frontend/src/Dashboard.tsx",
+      "bytes": 12555,
+      "sha256": "e7f4e7fb499032cdaab81b5bc2743a7cd8106cddee23e1eaf3822c77ebccbd61"
+    },
+    {
+      "path": "frontend/src/IbmBatches.tsx",
+      "bytes": 8639,
+      "sha256": "f458c5ef6d3c1bab8399f9f88fca120b53b57a14d643c36ef68491c6043245ac"
+    },
+    {
+      "path": "frontend/src/Icon.tsx",
+      "bytes": 1544,
+      "sha256": "bcc6e7d686dd376708d9f31918c47ef0dc0064e8ca41b16cc4a6cbf194148e02"
+    },
+    {
+      "path": "frontend/src/Network.tsx",
+      "bytes": 6000,
+      "sha256": "5d7ab38760c0f36994e5f847ed9c45ffbc0786997edaac617b079abecd193ff1"
+    },
+    {
+      "path": "frontend/src/Research.tsx",
+      "bytes": 8421,
+      "sha256": "e0497f2290fb160a34c4e079a61ff933fde7557b2ed4cf932589fbf578c7ee43"
+    },
+    {
+      "path": "frontend/src/WalletAnalysis.tsx",
+      "bytes": 3205,
+      "sha256": "7a475e29854c517130c7640b7070f3a6e2d82f2e52f7cfc1b16e25a606c6056c"
+    },
+    {
+      "path": "frontend/src/Workflows.tsx",
+      "bytes": 5459,
+      "sha256": "9591342b2c281c3ad7f59a99c842e6b39785666516e438f1d4f35dfb3028d71d"
+    },
+    {
+      "path": "frontend/src/client.ts",
+      "bytes": 3981,
+      "sha256": "cb080106fb676b422b69afa7574b0f5d033e5f588b302efd9596b031abd168af"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "bytes": 5115,
+      "sha256": "b69591556adfbd31ee2530e3ace79789e7b170cca950070ea53552fa4954d097"
+    },
+    {
+      "path": "frontend/src/style.css",
+      "bytes": 17995,
+      "sha256": "8139b9badd48ccc24c07b289a0fcdaf30cc882becf7991ccd5739170742ee12e"
+    },
+    {
+      "path": "frontend/src/ui.tsx",
+      "bytes": 2143,
+      "sha256": "dc9cb4060dabf9ffe0496f1d3444bdd00b7fb4f203ede8c665e1da6dd8406a2d"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "bytes": 269,
+      "sha256": "03eafc30f30fcbf395ae4e0ba4aef6ce180a6f1cab526c61c03eea35dc5f10d2"
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "bytes": 279,
+      "sha256": "f63294448a0b64b2000fe22c8a4a98486fbcebffe32c471ba5830425e4e120f6"
+    },
+    {
+      "path": "infra/api.Dockerfile",
+      "bytes": 510,
+      "sha256": "93d584130f7c7f2d095a5b40e9ea689c245c669a087768ba104d47226fc92ef7"
+    },
+    {
+      "path": "infra/frontend.Dockerfile",
+      "bytes": 288,
+      "sha256": "83622af16aed3d042f21f19f082b44d7cee4761ab1cda6602dee48659851c988"
+    },
+    {
+      "path": "infra/nginx.conf",
+      "bytes": 921,
+      "sha256": "6da1a873ed376fdf83f56a2d76d7b468d517121a283d8fcbda0ec6bf54887718"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 1050,
+      "sha256": "95d40ef5543d2bfb28540036ca6236d439ca6aa92aff111592b9a05888c4a9d7"
+    },
+    {
+      "path": "scripts/acquire_elliptic_plus.py",
+      "bytes": 2143,
+      "sha256": "ec98b1ce4a9f1e45bdbec85d8924926202b973b3f43450beb0648f5f226c8a5b"
+    },
+    {
+      "path": "scripts/acquire_phase2.py",
+      "bytes": 4508,
+      "sha256": "80b6d8ec1861cc9d1da662c2ddf038ffc544294d73cc2ef2cbb31bfceeb36f7e"
+    },
+    {
+      "path": "scripts/adapt_ibm_phase2.py",
+      "bytes": 7724,
+      "sha256": "802c03a9fa186e7cc0511ee45d881bb8675e2063d547308cc99fc0c187605b3a"
+    },
+    {
+      "path": "scripts/analyze_elliptic.py",
+      "bytes": 8824,
+      "sha256": "275b21c5f65671012c030f09602b24a295c74fe9d894777fbc52c0deebb8eb85"
+    },
+    {
+      "path": "scripts/audit_elliptic_selection.py",
+      "bytes": 4643,
+      "sha256": "dc9d69c65beef1ad5dcc9413d023df6d82f5f4f4c5df89db5baaf5afb940b79f"
+    },
+    {
+      "path": "scripts/benchmark_elliptic_plus.py",
+      "bytes": 8551,
+      "sha256": "07a1efb9a6768774524480465eba8c3494e612d703faebfeec9c37b4f5bdff09"
+    },
+    {
+      "path": "scripts/benchmark_ibm_phase2.py",
+      "bytes": 13081,
+      "sha256": "36311b16fbd99e5b2c08f1d26d69fba332a2d3e21521cd2c5f10caedd696ca8c"
+    },
+    {
+      "path": "scripts/benchmark_t_graph_phase2.py",
+      "bytes": 11306,
+      "sha256": "302de16100ae3e0cae79fc385c8ad1d3110dfd723956f995bf0b91f598143c9e"
+    },
+    {
+      "path": "scripts/build_elliptic_plus.py",
+      "bytes": 4947,
+      "sha256": "c9a3b2e2bc49c3dad3f6455ed70c4478182dc58c565321bbf316ae9291db8305"
+    },
+    {
+      "path": "scripts/build_ibm_event_history.py",
+      "bytes": 2977,
+      "sha256": "bd2bfa7c878b5331cfdcb471a2ebf924f614a1c42888294eaffb893d020832f6"
+    },
+    {
+      "path": "scripts/check_graph_faithfulness.py",
+      "bytes": 3173,
+      "sha256": "346e30e2fe776f29ae8bee313accc6125247151120a8aac3ce8028278a84d55b"
+    },
+    {
+      "path": "scripts/check_inference_parity.py",
+      "bytes": 1939,
+      "sha256": "f4f5df171cca090e55623f52c0ba05ce6c1b95f53a88d0be8a9d0d4a070523e3"
+    },
+    {
+      "path": "scripts/elliptic_development.py",
+      "bytes": 6145,
+      "sha256": "fd5d86f980b0e30935a98c1dd852b90633f27f3c0dd784008de808d9f329517f"
+    },
+    {
+      "path": "scripts/elliptic_temporal_development.py",
+      "bytes": 3450,
+      "sha256": "4944998aee8f233631b8c700b0629a65e95caa4d3429a287040cd9c66a08f5bb"
+    },
+    {
+      "path": "scripts/export_elliptic_plus.py",
+      "bytes": 3724,
+      "sha256": "d83f053cb80f98aa921c364e11737a605930b88df5b6090fe3817d3841180a4c"
+    },
+    {
+      "path": "scripts/export_ibm_models.py",
+      "bytes": 2500,
+      "sha256": "3e5091c0a0152f76828ac63218dbaf0957c5f3e2807ed89a944540a1a26c0a8e"
+    },
+    {
+      "path": "scripts/fuse_ibm_phase2.py",
+      "bytes": 3629,
+      "sha256": "964fccfb48bf61892c4a2a2d92d7c9b71ee21dc7b9f52086217f8399cee14d70"
+    },
+    {
+      "path": "scripts/install.ps1",
+      "bytes": 459,
+      "sha256": "8252e3947f363f457c7fefa9df75a02311953723164e7249621648e36aeab650"
+    },
+    {
+      "path": "scripts/install.sh",
+      "bytes": 351,
+      "sha256": "a46a7f8ae1c56c416220a39d2d140126aaac232a478b1522762fe0c6800a963e"
+    },
+    {
+      "path": "scripts/plot_benchmarks.py",
+      "bytes": 1616,
+      "sha256": "49a6924efec5935fbc15a33525ab90702bad4e3026d7e5c5fc6f2b9acc36790e"
+    },
+    {
+      "path": "scripts/plot_elliptic_run.py",
+      "bytes": 2352,
+      "sha256": "fbdd97ab0a9ed89a680a242388db8d901dac272990d0e285130dc4ef54e91a47"
+    },
+    {
+      "path": "scripts/prepare_ibm_phase2.py",
+      "bytes": 3383,
+      "sha256": "c961e0c6c2229c00281ebe1520facaa2fcdf24c3e1f5033a875f7e445addb79b"
+    },
+    {
+      "path": "scripts/prepare_release.py",
+      "bytes": 4755,
+      "sha256": "96b014bc380d49ff2111f885ecdf58257b75c2c4c33664e151c49123e973cd47"
+    },
+    {
+      "path": "scripts/profile_tsocial_sampling.py",
+      "bytes": 2039,
+      "sha256": "7766ebbf9039b9634a22b83e04b77c3d3c24df4d54b8d5640dddda465d74e3d0"
+    },
+    {
+      "path": "scripts/report_phase2.py",
+      "bytes": 6249,
+      "sha256": "e49484db56a58531ba43d156224cdbe29195e0cfbe819e94c6399283b768665a"
+    },
+    {
+      "path": "scripts/smoke_release.py",
+      "bytes": 2674,
+      "sha256": "10d530c16547ab747a755094b8f03ed8f68c2e78b6090cb680875b1bc2b61b8e"
+    },
+    {
+      "path": "scripts/validate_t_graph.py",
+      "bytes": 472,
+      "sha256": "07522ae9f94f5eca77ed4b11e05c78236948508025244d8f124ff102ac5719b5"
+    },
+    {
+      "path": "scripts/verify_ibm_rollback.py",
+      "bytes": 4854,
+      "sha256": "be5f2cd8f1f8b424146bbbcc66c66b01ea142faf79aa65e020065ee9892d1776"
+    },
+    {
+      "path": "tests/conftest.py",
+      "bytes": 201,
+      "sha256": "84ae196fa26e0f2de365dadd2c10edc4a7814748488fd3642aa02afd5e9b2fd1"
+    },
+    {
+      "path": "tests/integration/test_advanced_workflows.py",
+      "bytes": 6092,
+      "sha256": "eb318b7fd8523e703c45b356fe8292acf497c9e287f30bb289b8c7a3192059ff"
+    },
+    {
+      "path": "tests/integration/test_api.py",
+      "bytes": 3028,
+      "sha256": "7978cd98868e50cd3e4bd8e485a27a027a77d3c0e63b9386da888d1ebbdf7253"
+    },
+    {
+      "path": "tests/integration/test_elliptic_plus_release.py",
+      "bytes": 3912,
+      "sha256": "49fe8a7e2f7954a6083ebdeee2285b5fce1fa0f54d8b1b976b218a9e8cbf1fac"
+    },
+    {
+      "path": "tests/integration/test_graph_inference.py",
+      "bytes": 1463,
+      "sha256": "da7b690433728f6b0417bae2b164b626e27ff053901539b6e19ca7b7ae4ea7e6"
+    },
+    {
+      "path": "tests/integration/test_phase2.py",
+      "bytes": 6326,
+      "sha256": "6eff53398b732f3c304942f90a5477cbcfe3f35afba9ce9bc169fd827b631365"
+    },
+    {
+      "path": "tests/integration/test_training.py",
+      "bytes": 708,
+      "sha256": "f1e44229ae0dec494608ad7cd5006c8eb7a61a4e3414edc7015aaf434c7cb094"
+    },
+    {
+      "path": "tests/leakage/test_replay.py",
+      "bytes": 1602,
+      "sha256": "38ec558f2bc565283fe58b6d1f45bbbd96bbb61481a3c420e0354a35b5c2d5cd"
+    },
+    {
+      "path": "tests/leakage/test_sampled_graph.py",
+      "bytes": 1244,
+      "sha256": "8d0ee00727c3537d3f251ac95803d8385adcfd29d6b4c94e68ae656bcad50b29"
+    },
+    {
+      "path": "tests/leakage/test_temporal.py",
+      "bytes": 1132,
+      "sha256": "ab826e926c837ce01d0b8df2548ef87f7814e94837751bbb3e765f66dc6bb4f1"
+    },
+    {
+      "path": "tests/model/test_graph.py",
+      "bytes": 1500,
+      "sha256": "0feca707ce93f2eabd31fd5e136422b1f3760b39924f3e1cc722872e66b34dcb"
+    },
+    {
+      "path": "tests/model/test_pretraining.py",
+      "bytes": 1594,
+      "sha256": "9b09c5d005929eda736ca6509bfc1ea584c02b9f8b6e0d1a866999d5fcbaaf1b"
+    },
+    {
+      "path": "tests/unit/test_config.py",
+      "bytes": 361,
+      "sha256": "1988fa4ba6736bb57c5435906360da659a4c2ec0c88ea23d35a458aff474455e"
+    },
+    {
+      "path": "tests/unit/test_elliptic.py",
+      "bytes": 1292,
+      "sha256": "e7ccacec0b973a4f75e058beab2f5b7b698bf318738ef74c6192fb8a84c1c7d6"
+    },
+    {
+      "path": "tests/unit/test_research_analysis.py",
+      "bytes": 494,
+      "sha256": "7fc55dabca3b3e9a1fb1bf0fc353fdc3fa0012e161a6a570996982dc9c17cbe1"
+    }
+  ]
+}

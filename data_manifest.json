@@ -1,0 +1,333 @@
+{
+  "archive": {
+    "crc32_verified": true,
+    "members": {
+      "elliptic_txs_classes.csv": {
+        "crc32": "a0d598c5",
+        "size_bytes": 3305144
+      },
+      "elliptic_txs_edgelist.csv": {
+        "crc32": "68acfa24",
+        "size_bytes": 4470584
+      },
+      "elliptic_txs_features.csv": {
+        "crc32": "f62b0d9d",
+        "size_bytes": 689683771
+      }
+    },
+    "name": "archive.zip",
+    "sha256": "70ed052c52002392720615a03261039b62d1ad594f6081ad021cb174a8ad5717",
+    "size_bytes": 153218318
+  },
+  "citation": "https://arxiv.org/abs/1908.02591",
+  "dataset": "elliptic",
+  "edges": 234355,
+  "feature_count": 166,
+  "fixture": false,
+  "nodes": 203769,
+  "provider_version": null,
+  "sha256": {
+    "elliptic_txs_classes.csv": "93e2e7b2405c735ba752bf6ba06b947561deddd1f5a8fc91e46f6a4c0e439493",
+    "elliptic_txs_edgelist.csv": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e",
+    "elliptic_txs_features.csv": "fd7f83573443c9e302e371d3f110e3b6224160f5d1ed8a287757936127800ff0"
+  },
+  "snapshot_counts": [
+    {
+      "1": 17,
+      "2": 2130,
+      "step": 1,
+      "unknown": 5733
+    },
+    {
+      "1": 18,
+      "2": 1099,
+      "step": 2,
+      "unknown": 3427
+    },
+    {
+      "1": 11,
+      "2": 1268,
+      "step": 3,
+      "unknown": 5342
+    },
+    {
+      "1": 30,
+      "2": 1410,
+      "step": 4,
+      "unknown": 4253
+    },
+    {
+      "1": 8,
+      "2": 1874,
+      "step": 5,
+      "unknown": 4921
+    },
+    {
+      "1": 5,
+      "2": 480,
+      "step": 6,
+      "unknown": 3843
+    },
+    {
+      "1": 102,
+      "2": 1101,
+      "step": 7,
+      "unknown": 4845
+    },
+    {
+      "1": 67,
+      "2": 1098,
+      "step": 8,
+      "unknown": 3292
+    },
+    {
+      "1": 248,
+      "2": 530,
+      "step": 9,
+      "unknown": 4218
+    },
+    {
+      "1": 18,
+      "2": 954,
+      "step": 10,
+      "unknown": 5755
+    },
+    {
+      "1": 131,
+      "2": 565,
+      "step": 11,
+      "unknown": 3600
+    },
+    {
+      "1": 16,
+      "2": 490,
+      "step": 12,
+      "unknown": 1541
+    },
+    {
+      "1": 291,
+      "2": 518,
+      "step": 13,
+      "unknown": 3719
+    },
+    {
+      "1": 43,
+      "2": 374,
+      "step": 14,
+      "unknown": 1605
+    },
+    {
+      "1": 147,
+      "2": 471,
+      "step": 15,
+      "unknown": 3021
+    },
+    {
+      "1": 128,
+      "2": 402,
+      "step": 16,
+      "unknown": 2445
+    },
+    {
+      "1": 99,
+      "2": 712,
+      "step": 17,
+      "unknown": 2574
+    },
+    {
+      "1": 52,
+      "2": 337,
+      "step": 18,
+      "unknown": 1587
+    },
+    {
+      "1": 80,
+      "2": 665,
+      "step": 19,
+      "unknown": 2761
+    },
+    {
+      "1": 260,
+      "2": 640,
+      "step": 20,
+      "unknown": 3391
+    },
+    {
+      "1": 100,
+      "2": 541,
+      "step": 21,
+      "unknown": 2896
+    },
+    {
+      "1": 158,
+      "2": 1605,
+      "step": 22,
+      "unknown": 4131
+    },
+    {
+      "1": 53,
+      "2": 1134,
+      "step": 23,
+      "unknown": 2978
+    },
+    {
+      "1": 137,
+      "2": 989,
+      "step": 24,
+      "unknown": 3466
+    },
+    {
+      "1": 118,
+      "2": 476,
+      "step": 25,
+      "unknown": 1720
+    },
+    {
+      "1": 96,
+      "2": 421,
+      "step": 26,
+      "unknown": 2006
+    },
+    {
+      "1": 24,
+      "2": 182,
+      "step": 27,
+      "unknown": 883
+    },
+    {
+      "1": 85,
+      "2": 199,
+      "step": 28,
+      "unknown": 1369
+    },
+    {
+      "1": 329,
+      "2": 845,
+      "step": 29,
+      "unknown": 3101
+    },
+    {
+      "1": 83,
+      "2": 441,
+      "step": 30,
+      "unknown": 1959
+    },
+    {
+      "1": 106,
+      "2": 604,
+      "step": 31,
+      "unknown": 2106
+    },
+    {
+      "1": 342,
+      "2": 981,
+      "step": 32,
+      "unknown": 3202
+    },
+    {
+      "1": 23,
+      "2": 418,
+      "step": 33,
+      "unknown": 2710
+    },
+    {
+      "1": 37,
+      "2": 478,
+      "step": 34,
+      "unknown": 1971
+    },
+    {
+      "1": 182,
+      "2": 1159,
+      "step": 35,
+      "unknown": 4166
+    },
+    {
+      "1": 33,
+      "2": 1675,
+      "step": 36,
+      "unknown": 4685
+    },
+    {
+      "1": 40,
+      "2": 458,
+      "step": 37,
+      "unknown": 2808
+    },
+    {
+      "1": 111,
+      "2": 645,
+      "step": 38,
+      "unknown": 2135
+    },
+    {
+      "1": 81,
+      "2": 1102,
+      "step": 39,
+      "unknown": 1577
+    },
+    {
+      "1": 112,
+      "2": 1099,
+      "step": 40,
+      "unknown": 3270
+    },
+    {
+      "1": 116,
+      "2": 1016,
+      "step": 41,
+      "unknown": 4210
+    },
+    {
+      "1": 239,
+      "2": 1915,
+      "step": 42,
+      "unknown": 4986
+    },
+    {
+      "1": 24,
+      "2": 1346,
+      "step": 43,
+      "unknown": 3693
+    },
+    {
+      "1": 24,
+      "2": 1567,
+      "step": 44,
+      "unknown": 3384
+    },
+    {
+      "1": 5,
+      "2": 1216,
+      "step": 45,
+      "unknown": 4377
+    },
+    {
+      "1": 2,
+      "2": 710,
+      "step": 46,
+      "unknown": 2807
+    },
+    {
+      "1": 22,
+      "2": 824,
+      "step": 47,
+      "unknown": 4275
+    },
+    {
+      "1": 36,
+      "2": 435,
+      "step": 48,
+      "unknown": 2483
+    },
+    {
+      "1": 56,
+      "2": 420,
+      "step": 49,
+      "unknown": 1978
+    }
+  ],
+  "source": "https://www.kaggle.com/datasets/ellipticco/elliptic-data-set",
+  "status": "validated",
+  "version": "0c7452a7a915826cb4809bc6c31172662c43fed0faefd29154cb990e021e0fe4"
+}

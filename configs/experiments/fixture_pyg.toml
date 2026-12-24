@@ -1,0 +1,12 @@
+[experiment]
+raw = "datasets/fixtures/elliptic"
+results = "results"
+protocol = "prospective"
+profile = "gpu_6gb"
+graph_backend = "pyg"
+fixture = true
+epochs = 3
+
+[matrix]
+models = ["gcn", "sage", "gat", "temporal", "fusion"]
+seeds = [17, 31, 47]

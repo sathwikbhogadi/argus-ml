@@ -1,0 +1,84 @@
+{
+  "dataset": "ibm-aml",
+  "archive": "archive (1).zip",
+  "archive_bytes": 8176169418,
+  "archive_sha256": "2e307f78b7f084b73a606bb29538c17f88a32a57b924e1e3796606852747d2a0",
+  "archive_inventory": {
+    "HI-Large_Patterns.txt": {
+      "bytes": 13807473,
+      "crc32": "b9245e59"
+    },
+    "HI-Large_Trans.csv": {
+      "bytes": 17052760651,
+      "crc32": "2718809d"
+    },
+    "HI-Large_accounts.csv": {
+      "bytes": 147691860,
+      "crc32": "5eab38fc"
+    },
+    "HI-Medium_Patterns.txt": {
+      "bytes": 2279574,
+      "crc32": "3500abe5"
+    },
+    "HI-Medium_Trans.csv": {
+      "bytes": 3031783420,
+      "crc32": "7706998e"
+    },
+    "HI-Medium_accounts.csv": {
+      "bytes": 145008642,
+      "crc32": "7ae53c01"
+    },
+    "HI-Small_Patterns.txt": {
+      "bytes": 323844,
+      "crc32": "724421b2"
+    },
+    "HI-Small_Trans.csv": {
+      "bytes": 475664283,
+      "crc32": "df0a1518"
+    },
+    "HI-Small_accounts.csv": {
+      "bytes": 34053187,
+      "crc32": "fcefb02c"
+    },
+    "LI-Large_Patterns.txt": {
+      "bytes": 1934790,
+      "crc32": "c1e430b9"
+    },
+    "LI-Large_Trans.csv": {
+      "bytes": 16742513790,
+      "crc32": "faa4ba1e"
+    },
+    "LI-Large_accounts.csv": {
+      "bytes": 144349585,
+      "crc32": "b6b5fa59"
+    },
+    "LI-Medium_Patterns.txt": {
+      "bytes": 390893,
+      "crc32": "eb047caf"
+    },
+    "LI-Medium_Trans.csv": {
+      "bytes": 2976436978,
+      "crc32": "b5f0bb69"
+    },
+    "LI-Medium_accounts.csv": {
+      "bytes": 141781157,
+      "crc32": "9129a59f"
+    },
+    "LI-Small_Patterns.txt": {
+      "bytes": 99156,
+      "crc32": "096857e0"
+    },
+    "LI-Small_Trans.csv": {
+      "bytes": 650422357,
+      "crc32": "dbae870b"
+    },
+    "LI-Small_accounts.csv": {
+      "bytes": 47248016,
+      "crc32": "20e03693"
+    }
+  },
+  "nested_archive": null,
+  "file": "datasets/raw/ibm-aml/HI-Small_Trans.csv",
+  "bytes": 475664283,
+  "sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040"
+}

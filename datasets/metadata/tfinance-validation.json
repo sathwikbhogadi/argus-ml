@@ -1,0 +1,21 @@
+{
+  "dataset": "tfinance",
+  "source": "https://github.com/squareRoot3/Rethinking-Anomaly-Detection",
+  "sha256": "b7d853ec4079e9f7137c03f78a044b1c33d0ff5ed6caa297b895542a7c8e3700",
+  "node_features": 10,
+  "task": "static supervised anomaly node classification",
+  "nodes": 39357,
+  "release_directed_edge_entries": 42445086,
+  "positive": "publisher anomaly class (1)",
+  "negative": "publisher normal class (0)",
+  "positives": 1804,
+  "timestamp_semantics": "none",
+  "publisher_split_masks": false,
+  "nonfinite_features": 0,
+  "missing_labels": 0,
+  "zero_outdegree": 0,
+  "degree_mean": 1078.4634499580761,
+  "degree_max": 7723,
+  "self_loop_entries": 0,
+  "repeated_directed_entries": 0
+}

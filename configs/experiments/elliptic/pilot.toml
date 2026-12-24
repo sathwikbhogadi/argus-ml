@@ -1,0 +1,5 @@
+model = "gcn"
+profile = "gpu_6gb"
+protocol = "prospective"
+epochs = 20
+seed = 17

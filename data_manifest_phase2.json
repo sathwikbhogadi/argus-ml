@@ -1,0 +1,66 @@
+{
+  "elliptic_frozen_manifest": "data_manifest.json",
+  "ibm_aml": {
+    "acquisition": "datasets/metadata/ibm-aml-acquisition.json",
+    "validation": "datasets/metadata/ibm-hi-small-validation.json",
+    "license": "CDLA-Sharing-1.0",
+    "synthetic": true
+  },
+  "tfinance": {
+    "acquisition": "datasets/metadata/tfinance-acquisition.json",
+    "validation": "datasets/metadata/tfinance-validation.json",
+    "license": "Data redistribution terms unverified"
+  },
+  "tsocial": {
+    "acquisition": "datasets/metadata/tsocial-acquisition.json",
+    "validation": "datasets/metadata/tsocial-validation.json",
+    "license": "Data redistribution terms unverified"
+  },
+  "elliptic_plus": {
+    "status": "validated official full release",
+    "pointers": {
+      "Actors Dataset/AddrAddr_edgelist.csv": {
+        "expected_sha256": "ffba894458e262a691e5e4d006f5dc1d0e069fabfe828f443fd157bf7f8393f2",
+        "expected_bytes": 200631481
+      },
+      "Actors Dataset/AddrTx_edgelist.csv": {
+        "expected_sha256": "f5f903f752387f66a1bccaeff54e293b2e8470fcddf5eb56b88aa06fd23a8f3b",
+        "expected_bytes": 21248388
+      },
+      "Actors Dataset/TxAddr_edgelist.csv": {
+        "expected_sha256": "9f5afbdde7bc3d91fb7a4655be55799d6504cd0063ae55a0753a5a41189932b8",
+        "expected_bytes": 36702878
+      },
+      "Actors Dataset/wallets_classes.csv": {
+        "expected_sha256": "4e5132c99f941666bf1fefd4100a1428d339c9252ec6987909e1adf8eac902f9",
+        "expected_bytes": 30421134
+      },
+      "Actors Dataset/wallets_features.csv": {
+        "expected_sha256": "317daca2810c355ddfdb8c0dab34cf11d1aa90567fe975090c7e5a901386eb77",
+        "expected_bytes": 606463522
+      },
+      "Actors Dataset/wallets_features_classes_combined.csv": {
+        "expected_sha256": "99bf27f7b76d6578ad59e0a61ec225ecd656fef6ae6958f29435ab286be2cc7d",
+        "expected_bytes": 609000048
+      },
+      "Transactions Dataset/txs_classes.csv": {
+        "expected_sha256": "013a11742969071a906878ded0319571df0657f9b7133e5c6cdb36217bf0d240",
+        "expected_bytes": 2361914
+      },
+      "Transactions Dataset/txs_edgelist.csv": {
+        "expected_sha256": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e",
+        "expected_bytes": 4470584
+      },
+      "Transactions Dataset/txs_features.csv": {
+        "expected_sha256": "2db326ec8ddb68f1d810c1834e1ff62e0a8300378f0984a1e3b2ca82a439821b",
+        "expected_bytes": 694789588
+      }
+    },
+    "independent_of_elliptic": false,
+    "acquisition": "datasets/metadata/elliptic-plus-acquisition.json",
+    "validation": "datasets/metadata/elliptic-plus-validation.json"
+  },
+  "dgraph_fin": {
+    "status": "externally blocked; no complete release archive or NPZ found"
+  }
+}

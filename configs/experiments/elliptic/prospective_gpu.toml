@@ -1,0 +1,8 @@
+[experiment]
+profile = "gpu_6gb"
+protocol = "prospective"
+epochs = 20
+
+[matrix]
+models = ["gcn", "sage", "gat", "temporal", "fusion", "autoencoder"]
+seeds = [17, 31, 47]

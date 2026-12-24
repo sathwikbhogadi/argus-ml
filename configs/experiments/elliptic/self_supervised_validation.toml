@@ -1,0 +1,16 @@
+[experiment]
+profile = "gpu_6gb"
+protocol = "prospective"
+epochs = 10
+feature_view = "snapshot_degree"
+supervised_fraction = 0.1
+
+[matrix]
+seeds = [17, 31, 47]
+
+[variants.limited_labels_from_scratch]
+model = "gcn"
+
+[variants.limited_labels_masked_pretraining]
+model = "gcn"
+pretrain_epochs = 5

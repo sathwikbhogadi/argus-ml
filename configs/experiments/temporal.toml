@@ -1,0 +1,7 @@
+raw = "datasets/raw/elliptic"
+results = "results"
+protocol = "prospective"
+model = "temporal"
+profile = "gpu_6gb"
+seed = 17
+epochs = 20

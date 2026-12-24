@@ -1,0 +1,8 @@
+[experiment]
+profile = "cpu_smoke"
+protocol = "benchmark"
+epochs = 20
+
+[matrix]
+models = ["logistic", "random_forest", "mlp", "isolation_forest"]
+seeds = [17, 31, 47]

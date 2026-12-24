@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "ARGUS — Adaptive Temporal Graph Intelligence for Financial Crime Detection"
+message: "If you use this software, please cite it."
+type: software
+authors:
+  - name: "ARGUS contributors"
+version: "0.1.0-alpha"
+license: MIT

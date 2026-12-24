@@ -1,0 +1,53 @@
+{
+  "source": "https://github.com/git-disl/EllipticPlusPlus",
+  "archive": "Elliptic++ Dataset-20261224T092735Z-1-001.zip",
+  "archive_sha256": "bdd6814c9c2f47048fd0aca6ed24fb0990f4bd91527dc5413a94b42e41a64b8b",
+  "publisher_lfs_hash_match": true,
+  "files": {
+    "AddrAddr_edgelist.csv": {
+      "bytes": 200631481,
+      "crc32": "a9e7a371",
+      "sha256": "ffba894458e262a691e5e4d006f5dc1d0e069fabfe828f443fd157bf7f8393f2"
+    },
+    "AddrTx_edgelist.csv": {
+      "bytes": 21248388,
+      "crc32": "d139ad59",
+      "sha256": "f5f903f752387f66a1bccaeff54e293b2e8470fcddf5eb56b88aa06fd23a8f3b"
+    },
+    "TxAddr_edgelist.csv": {
+      "bytes": 36702878,
+      "crc32": "0bd1cd35",
+      "sha256": "9f5afbdde7bc3d91fb7a4655be55799d6504cd0063ae55a0753a5a41189932b8"
+    },
+    "wallets_classes.csv": {
+      "bytes": 30421134,
+      "crc32": "29d0b16e",
+      "sha256": "4e5132c99f941666bf1fefd4100a1428d339c9252ec6987909e1adf8eac902f9"
+    },
+    "wallets_features.csv": {
+      "bytes": 606463522,
+      "crc32": "cf193eeb",
+      "sha256": "317daca2810c355ddfdb8c0dab34cf11d1aa90567fe975090c7e5a901386eb77"
+    },
+    "wallets_features_classes_combined.csv": {
+      "bytes": 609000048,
+      "crc32": "56bc3e90",
+      "sha256": "99bf27f7b76d6578ad59e0a61ec225ecd656fef6ae6958f29435ab286be2cc7d"
+    },
+    "txs_classes.csv": {
+      "bytes": 2361914,
+      "crc32": "3cb833eb",
+      "sha256": "013a11742969071a906878ded0319571df0657f9b7133e5c6cdb36217bf0d240"
+    },
+    "txs_edgelist.csv": {
+      "bytes": 4470584,
+      "crc32": "68acfa24",
+      "sha256": "a35053ba68a98e4382cae2ba65b9d9e36b23b6439e02dff084971b1b72a5156e"
+    },
+    "txs_features.csv": {
+      "bytes": 694789588,
+      "crc32": "027fba6b",
+      "sha256": "2db326ec8ddb68f1d810c1834e1ff62e0a8300378f0984a1e3b2ca82a439821b"
+    }
+  }
+}

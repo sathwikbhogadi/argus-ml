@@ -1,0 +1,9 @@
+# Security policy
+
+Research API and UI bind to loopback by default. For real or nonpublic deployment, add authenticated individual identities, role and tenant authorization, network restrictions, TLS, secrets provisioning, and independent review before exposing the service. The optional bearer token serves local endpoint access and does not provide individual user attribution. The console expects a loopback proxy. Keep untrusted inputs away from model artifact storage.
+
+Transaction IDs, batch sizes, neighborhood expansion, review notes, and POST bodies have explicit bounds. SQL uses parameters. Checkpoint SHA-256 values detect corruption when the manifest is trusted. Only load locally produced Joblib checkpoints from trusted storage with explicit opt-in. A hash stored next to an artifact provides no provenance against tampering with both files. Torch loads state dictionaries with weights_only. No request accepts a filesystem path or uploaded model. Application errors avoid echoing dataset rows.
+
+Record suspected issues with a minimal synthetic reproduction. Keep public issue reports free of sensitive data, identifiers, access tokens, and checkpoint contents. Before sharing this project, review dependency advisories, audit logs, runtime dependencies, and all artifacts.
+
+CSV model inference reads at most 16 KiB and 500 identifiers, returning an explicit unavailable list. Research-file staging accepts the IBM AML CSV and canonical Parquet schemas, allows one import at a time, caps the stream at 512 MiB, generates its own storage identifiers, and removes incomplete uploads. Uploads do not train or change any installed model. A reviewer can select a compatible local numeric IBM model for batch scoring. The report export uses the same access check as the investigation and carries private review notes. Session tokens are held in browser memory. The Compose web server applies a CSP for the static console.

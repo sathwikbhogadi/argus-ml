@@ -1,0 +1,63 @@
+{
+  "dataset": "ibm-aml",
+  "source": "https://github.com/IBM-Labs/AML-Data",
+  "synthetic": true,
+  "unit": "simulated transaction",
+  "positive": "simulator flagged laundering",
+  "negative": "simulator did not flag laundering",
+  "rows": 5078345,
+  "positives": 5177,
+  "sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+  "version": "2486a39ff4a9fce2ad2846cbb870a4583d036962a6a8023b0852385f2e6d1f46",
+  "minimum_timestamp": "2022-09-01T00:00:00",
+  "maximum_timestamp": "2022-09-18T16:18:00",
+  "exact_duplicate_rows_beyond_first": 9,
+  "null_counts": {
+    "timestamp": 0,
+    "from_bank": 0,
+    "from_account": 0,
+    "to_bank": 0,
+    "to_account": 0,
+    "received": 0,
+    "receiving_currency": 0,
+    "paid": 0,
+    "payment_currency": 0,
+    "payment_format": 0,
+    "label": 0
+  },
+  "accounts": 515088,
+  "transaction_edges": 5078345,
+  "self_loop_transactions": 591212,
+  "raw_timestamp_regressions": 2418736,
+  "feature_names": [
+    "log_received",
+    "log_paid",
+    "log_prior_outgoing",
+    "log_prior_incoming",
+    "minute_of_day_fraction"
+  ],
+  "split_protocol": "Chronological 60/20/20, whole equal-minute groups, no label balancing.",
+  "partitions": {
+    "train": {
+      "rows": 3046861,
+      "positives": 2297,
+      "prevalence": 0.0007538906435180338,
+      "start_epoch": 1661990400,
+      "end_epoch": 1662471300
+    },
+    "validation": {
+      "rows": 1015602,
+      "positives": 1082,
+      "prevalence": 0.001065377972867324,
+      "start_epoch": 1662471360,
+      "end_epoch": 1662653460
+    },
+    "test": {
+      "rows": 1015882,
+      "positives": 1798,
+      "prevalence": 0.0017698905975300282,
+      "start_epoch": 1662653520,
+      "end_epoch": 1663517880
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[experiment]
+raw = "datasets/fixtures/elliptic"
+results = "results"
+protocol = "prospective"
+profile = "gpu_6gb"
+graph_backend = "native"
+fixture = true
+epochs = 3
+
+[matrix]
+models = ["gcn", "temporal", "fusion", "autoencoder"]
+seeds = [17, 31, 47]

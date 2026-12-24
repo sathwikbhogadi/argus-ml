@@ -1,0 +1,32 @@
+[experiment]
+profile = "gpu_6gb"
+protocol = "prospective"
+epochs = 20
+
+[matrix]
+seeds = [17, 31, 47]
+
+[variants.gcn_unweighted]
+model = "gcn"
+loss = "unweighted"
+
+[variants.gcn_focal]
+model = "gcn"
+loss = "focal"
+
+[variants.fusion_anomaly]
+model = "fusion"
+anomaly_branch = true
+
+[variants.gcn_capped_8]
+model = "gcn"
+max_incoming_edges = 8
+
+[variants.gcn_degree]
+model = "gcn"
+feature_view = "snapshot_degree"
+
+[variants.logistic_degree]
+model = "logistic"
+profile = "cpu_smoke"
+feature_view = "snapshot_degree"

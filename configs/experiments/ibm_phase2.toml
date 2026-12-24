@@ -1,0 +1,13 @@
+[ibm-hi-small]
+seeds = [17, 29, 41]
+primary_metric = "average_precision"
+review_budgets = [10, 50, 100, 1000]
+features = "strictly earlier role-specific account history plus current numeric attributes"
+calibration = "validation-only positive-slope Platt scaling"
+threshold = "validation maximum F1"
+random_forest_trees = 24
+random_forest_depth = 12
+random_forest_sample_fraction = 0.2
+xgboost_trees = 100
+neural_epochs = 8
+neural_batch_size = 16384

@@ -1,0 +1,6 @@
+raw = "datasets/raw/elliptic"
+results = "results"
+protocol = "prospective"
+model = "logistic"
+profile = "cpu_smoke"
+seed = 17

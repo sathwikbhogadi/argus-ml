@@ -1,0 +1,10 @@
+[experiment]
+raw = "datasets/fixtures/elliptic"
+results = "results"
+protocol = "prospective"
+profile = "cpu_smoke"
+fixture = true
+
+[matrix]
+models = ["logistic", "random_forest", "xgboost", "isolation_forest"]
+seeds = [17, 31, 47]
