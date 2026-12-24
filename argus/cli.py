@@ -3,12 +3,14 @@
 import argparse
 import json
 import logging
-from pathlib import Path
 import sys
+from pathlib import Path
 
 from argus.config import Experiment
 from argus.data.adapters import TASKS
 from argus.doctor import accepted, inspect
+
+LOGGER = logging.getLogger(__name__)
 
 
 def _parser() -> argparse.ArgumentParser:
@@ -70,7 +72,7 @@ def main() -> int:
     try:
         return _run(args)
     except (OSError, RuntimeError, TypeError, ValueError, ImportError) as error:
-        logging.error("%s", error)
+        LOGGER.error("%s", error)
         return 1
 
 

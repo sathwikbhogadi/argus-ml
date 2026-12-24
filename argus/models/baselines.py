@@ -1,7 +1,7 @@
 """Inductive tabular classifiers and training-distribution anomaly scores."""
 
-from dataclasses import dataclass
 import json
+from dataclasses import dataclass
 from typing import Any
 
 import numpy as np
@@ -10,7 +10,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.neural_network import MLPClassifier
 from sklearn.preprocessing import StandardScaler
 
-from argus.config import Experiment, HARDWARE
+from argus.config import HARDWARE, Experiment
 
 
 @dataclass
@@ -73,9 +73,9 @@ def fit(
     else:
         raise ValueError(f"Unknown tabular model {config.model!r}")
     model.fit(train, labels)
-    if config.model == "xgboost" and HARDWARE[config.profile].device == "cuda":
-        if not xgboost_device(model).startswith("cuda"):
-            raise RuntimeError("XGBoost CUDA profile selected but fitted booster reports CPU")
+    if (config.model == "xgboost" and HARDWARE[config.profile].device == "cuda"
+            and not xgboost_device(model).startswith("cuda")):
+        raise RuntimeError("XGBoost CUDA profile selected but fitted booster reports CPU")
     return Baseline(config.model, model, scaler)
 
 

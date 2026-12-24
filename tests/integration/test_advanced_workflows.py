@@ -47,10 +47,16 @@ def test_strict_earlier_account_counts():
 
 def test_dgraph_official_split_semantics(tmp_path):
     path = tmp_path / "dgraphfin.npz"
-    spec = dict(x=np.tile(np.arange(17), (8, 1)), y=np.array([0, 1, 0, 1, 0, 1, 2, 3]),
-                edge_index=np.asarray([[0, 7], [6, 1]]), edge_type=np.array([0, 2]),
-                edge_timestamp=np.array([10, 20]), train_mask=np.array([0, 1]),
-                valid_mask=np.array([2, 3]), test_mask=np.array([4, 5]))
+    spec = {
+        "x": np.tile(np.arange(17), (8, 1)),
+        "y": np.array([0, 1, 0, 1, 0, 1, 2, 3]),
+        "edge_index": np.asarray([[0, 7], [6, 1]]),
+        "edge_type": np.array([0, 2]),
+        "edge_timestamp": np.array([10, 20]),
+        "train_mask": np.array([0, 1]),
+        "valid_mask": np.array([2, 3]),
+        "test_mask": np.array([4, 5]),
+    }
     np.savez(path, **spec)
     _, summary = dgraph_fin.load(path)
     assert summary["background"] == [2, 3] and summary["partitions"]["test"]["positives"] == 1

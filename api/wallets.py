@@ -5,7 +5,8 @@ from contextlib import closing
 from pathlib import Path
 from typing import Annotated, Literal
 
-from fastapi import APIRouter, HTTPException, Path as ApiPath, Query
+from fastapi import APIRouter, HTTPException, Query
+from fastapi import Path as ApiPath
 
 Wallet = Annotated[str, ApiPath(pattern=r"^[A-Za-z0-9]{15,96}$")]
 Model = Literal["logistic-17", "forest-17", "relation-sage-17", "temporal-sage-17"]

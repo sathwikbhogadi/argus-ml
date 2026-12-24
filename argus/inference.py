@@ -1,7 +1,7 @@
 """Inference over a locally configured, integrity-checked research run."""
 
-from dataclasses import asdict, dataclass
 import json
+from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
@@ -11,7 +11,7 @@ import pyarrow.parquet as pq
 from sklearn.preprocessing import StandardScaler
 
 from argus.calibration import Platt, entropy
-from argus.config import Experiment, HARDWARE
+from argus.config import HARDWARE, Experiment
 from argus.data.adapters.elliptic import load
 from argus.graph import snapshots
 from argus.models import MODELS
@@ -138,6 +138,7 @@ class Run:
 
     def _graph_context(self, step: int):
         import torch
+
         from argus.models.graph_models import graph_input
 
         history_count = HARDWARE[self.config.profile].history

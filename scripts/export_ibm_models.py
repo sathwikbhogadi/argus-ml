@@ -1,7 +1,7 @@
 """Export and verify JSON-only IBM inference artifacts from trusted local runs."""
 import argparse
-from pathlib import Path
 import json
+from pathlib import Path
 
 import joblib
 import numpy as np

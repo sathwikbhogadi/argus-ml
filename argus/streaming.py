@@ -1,8 +1,8 @@
 """Idempotent local snapshot replay with durable label and prediction history."""
 
+import sqlite3
 from contextlib import closing
 from pathlib import Path
-import sqlite3
 from time import sleep
 
 import numpy as np

@@ -11,8 +11,8 @@ from api.main import create_app
 from argus.data.adapters import ibm_aml
 from argus.data.adapters.t_graph import ARRAY_MAGIC, StaticGraph, sample, tensor
 from argus.ibm_scoring import atomic_json
-from scripts.benchmark_t_graph_phase2 import splits
 from scripts.acquire_phase2 import extract_member
+from scripts.benchmark_t_graph_phase2 import splits
 
 
 def test_acquisition_rejects_repeated_exact_member(tmp_path):

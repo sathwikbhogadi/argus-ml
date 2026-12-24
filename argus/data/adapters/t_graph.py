@@ -7,6 +7,7 @@ pickle or the generic DGL deserializer.
 
 import struct
 from dataclasses import dataclass
+from itertools import pairwise
 from pathlib import Path
 
 import numpy as np
@@ -107,7 +108,7 @@ def load(path: Path, dataset: str) -> tuple[StaticGraph, dict]:
     if dataset == "tfinance":
         self_loops = 0
         repeated = 0
-        for node, (start, stop) in enumerate(zip(starts[:-1], starts[1:])):
+        for node, (start, stop) in enumerate(pairwise(starts)):
             adjacent = neighbors[start:stop]
             self_loops += int((adjacent == node).sum())
             repeated += len(adjacent) - len(np.unique(adjacent))

@@ -8,7 +8,8 @@ from textwrap import wrap
 from typing import Annotated, Literal
 from uuid import uuid4
 
-from fastapi import APIRouter, BackgroundTasks, HTTPException, Path as ApiPath
+from fastapi import APIRouter, BackgroundTasks, HTTPException
+from fastapi import Path as ApiPath
 from fastapi.responses import FileResponse, Response
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -42,8 +43,10 @@ def report_pdf(lines: list[str]) -> bytes:
     objects = [
         b"<< /Type /Catalog /Pages 2 0 R >>",
         b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
-        b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources "
-        b"<< /Font << /F1 4 0 R >> >> /Contents 5 0 R >>",
+        (
+            b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources "
+            b"<< /Font << /F1 4 0 R >> >> /Contents 5 0 R >>"
+        ),
         b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
         f"<< /Length {len(content)} >>\nstream\n".encode() + content + b"\nendstream",
     ]
@@ -102,7 +105,7 @@ def router(model_root: Path, imports: Path, jobs: Path, dependencies, work: thre
         def execute():
             try:
                 ibm_scoring.analyze(source, directory, checkpoint)
-            except Exception as error:
+            except ibm_scoring.ANALYSIS_ERRORS as error:
                 logging.getLogger(__name__).error("Batch processing failed (%s)", type(error).__name__)
             finally:
                 work.release()

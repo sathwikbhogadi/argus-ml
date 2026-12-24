@@ -1,25 +1,26 @@
 """Bounded local API for research models and human review."""
 
+import logging
+import os
+import secrets
+import sqlite3
 import threading
 from collections import Counter
 from contextlib import asynccontextmanager, closing
-import logging
-import os
 from pathlib import Path
-import secrets
-import sqlite3
 from time import perf_counter
 from typing import Annotated, Literal
 
-from fastapi import Depends, FastAPI, Header, HTTPException, Path as ApiPath, Query, Request
+from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request
+from fastapi import Path as ApiPath
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.responses import JSONResponse
 
+from api import ibm_batches, uploads, wallets
 from argus import __version__
 from argus.doctor import inspect
 from argus.inference import Run, document
 from argus.utils import now
-from api import ibm_batches, uploads, wallets
 
 TX = Annotated[str, ApiPath(pattern=r"^[0-9]{1,19}$")]
 Identifier = Annotated[str, Field(pattern=r"^[0-9]{1,19}$")]

@@ -13,7 +13,7 @@
     "environments and third-party dependencies"
   ],
   "file_count": 171,
-  "total_bytes": 1243765,
+  "total_bytes": 1244107,
   "files": [
     {
       "path": ".dockerignore",
@@ -157,13 +157,13 @@
     },
     {
       "path": "api/ibm_batches.py",
-      "bytes": 7278,
-      "sha256": "ed917d4f0098c3820668ee2146bb5c9c8b4bcad17988ebb5c6c074fafbe164d0"
+      "bytes": 7343,
+      "sha256": "737c5429fb672da5430c38fac10f71ef51b9c55ec5cbb7bab00825e26cfacc5a"
     },
     {
       "path": "api/main.py",
-      "bytes": 14955,
-      "sha256": "939c055461272e9002c6f405ef352ab9aba210d9b58ae7da4f4ea14531e3b45d"
+      "bytes": 14974,
+      "sha256": "5f385e5c15b418b538876aae0b1d8c94f52257c31b6926d5c2195868f2488de9"
     },
     {
       "path": "api/uploads.py",
@@ -172,8 +172,8 @@
     },
     {
       "path": "api/wallets.py",
-      "bytes": 2073,
-      "sha256": "6cd1dc257786cd6775f12a42d1e94c6c50fb405c7c820b99f262254a4a63252e"
+      "bytes": 2092,
+      "sha256": "2876ccdf27c9909281872e63445b9dc73ef207be482e7020b80d482fea4746c9"
     },
     {
       "path": "argus/__init__.py",
@@ -182,8 +182,8 @@
     },
     {
       "path": "argus/benchmark.py",
-      "bytes": 3517,
-      "sha256": "ca21d8c1d700f74c9146b2b4b70b08ebd84caa63c0c6f33cc53207c80a26b546"
+      "bytes": 3554,
+      "sha256": "88bf88ae7106a2024c629af992dff5a711a34197b26548e610f5bda20b9eef11"
     },
     {
       "path": "argus/calibration.py",
@@ -197,18 +197,18 @@
     },
     {
       "path": "argus/cli.py",
-      "bytes": 7273,
-      "sha256": "4f38d81c676dcfd6f81c70397af15350cd598f81e1132fd754da25dba493a25a"
+      "bytes": 7310,
+      "sha256": "0c4d0fd9f713dc68095d0faa467d326ee6d9c93b2811492a8dbb9a4a15b31096"
     },
     {
       "path": "argus/config.py",
       "bytes": 3710,
-      "sha256": "47dd8316a5ec8e56a2ecb0fd22b207fb6dbd99a06a5fe044390506ca4aaa4db1"
+      "sha256": "ee4668b18ccdd91717ce01454a4fec4de44da0d9442c012fa7e6dde969543ec5"
     },
     {
       "path": "argus/continual.py",
-      "bytes": 8444,
-      "sha256": "432287e77ecad3369e368e0b0d885ee9de939bf158218e573c8b468767fb05e0"
+      "bytes": 8443,
+      "sha256": "f50476c3b24bf117a21ce7302a3629820460113d60596e5bc56264504db8249a"
     },
     {
       "path": "argus/data/__init__.py",
@@ -227,13 +227,13 @@
     },
     {
       "path": "argus/data/adapters/elliptic.py",
-      "bytes": 7564,
-      "sha256": "63b72455645bc5cc27fcfb2fe3ef7af1a8f127c6fb1135fc5e8f43e298898001"
+      "bytes": 7562,
+      "sha256": "398c3b8f769f08620b77e49b873347a1ff6757759a955dad583a5fe5b789cf92"
     },
     {
       "path": "argus/data/adapters/elliptic_plus.py",
-      "bytes": 8549,
-      "sha256": "d2c05814609370314ead0dd517a40f67fb065a005f9e009bdbe6b2fa5935e0b8"
+      "bytes": 8539,
+      "sha256": "5140a37ac6a73cbd97b36b0be01712fbeedb70dea599c7bcb4c41ac90e6a17e5"
     },
     {
       "path": "argus/data/adapters/ibm_aml.py",
@@ -242,8 +242,8 @@
     },
     {
       "path": "argus/data/adapters/t_graph.py",
-      "bytes": 6110,
-      "sha256": "e87f9598ed2b2922cfa8d6acab79b0f2c4b83773ea0de8bfda5b121eb5e3d463"
+      "bytes": 6129,
+      "sha256": "1a419b0bebbe16b8b0c04fb124b6efd5a79293477e1804df2500a1df1f07f008"
     },
     {
       "path": "argus/data/fixtures.py",
@@ -253,7 +253,7 @@
     {
       "path": "argus/doctor.py",
       "bytes": 2202,
-      "sha256": "9dab2273d680e6eb774c802320f5ac804ace8ba6f9e663d295ace2fd7e32a6f8"
+      "sha256": "3d9b78b905a97e69513a379ae207fe9d55ca4c93cf7db6c2a787e62ca6dfa2eb"
     },
     {
       "path": "argus/elliptic_plus_graph.py",
@@ -268,7 +268,7 @@
     {
       "path": "argus/graph/__init__.py",
       "bytes": 1005,
-      "sha256": "91608d13b03402797982d751883b1c03a664cb12be8d3342b66a5bd87bc23b87"
+      "sha256": "a4ac1d4275777057e1712d42a93eb49f968aba20a00d4a08f2219299507a3fe8"
     },
     {
       "path": "argus/holdout.py",
@@ -282,8 +282,8 @@
     },
     {
       "path": "argus/ibm_scoring.py",
-      "bytes": 7065,
-      "sha256": "13bac9aa492538354ec43c0790554dffb33ea0716ae70f616a46451db936f97c"
+      "bytes": 7101,
+      "sha256": "6f03f96731b5c3723923327dfa1d71bc647c9745e6e77b5d68d72c37ae359b01"
     },
     {
       "path": "argus/independent.py",
@@ -292,8 +292,8 @@
     },
     {
       "path": "argus/inference.py",
-      "bytes": 13091,
-      "sha256": "ef59717eab70ccf856f99c46fa27b057106a49e64abd9928c611ca33dc8cb45c"
+      "bytes": 13092,
+      "sha256": "bdac1da4e73ed986e7e7ccac84f49648183afd5b437810a74cfbe19091d2f951"
     },
     {
       "path": "argus/models/__init__.py",
@@ -303,17 +303,17 @@
     {
       "path": "argus/models/autoencoder.py",
       "bytes": 2318,
-      "sha256": "ebd66d36112a58c8d0496f854007fb2170503e27c2da6751ec0e02262d6f015d"
+      "sha256": "0114f83ed2c12a5f90e3ed1f089a7069f2e44f994b5fe0cd2661578448452faa"
     },
     {
       "path": "argus/models/baselines.py",
-      "bytes": 3537,
-      "sha256": "f8de665c7427422a21546b8f34a08cdfaa2c46a372a361ab485eaa2e61c7755c"
+      "bytes": 3539,
+      "sha256": "8bb269a079403881135b87abec7a5bad4e84d17ca7407bee056234eb771c51bb"
     },
     {
       "path": "argus/models/graph_models.py",
       "bytes": 9338,
-      "sha256": "554fbd4940fca24e000457b7ace16df80796361b07714ca4b48551403ecc4ecc"
+      "sha256": "661a4e68a46207b3e63f2a124f344d1a30912d700129b38aa3a571193645f9cf"
     },
     {
       "path": "argus/models/native_graph.py",
@@ -323,22 +323,22 @@
     {
       "path": "argus/resources.py",
       "bytes": 2359,
-      "sha256": "dfe19d2e37adfc0da847512afe688e3a30f8d230203d6d96462e1295feca042b"
+      "sha256": "3a20d9eb9079790ca3d68d4e5fb9345491b0fe2ddcc097ffc12edf69577bcbfd"
     },
     {
       "path": "argus/streaming.py",
       "bytes": 4930,
-      "sha256": "86855a67f4d17455e08ee06d185da4484f2207a54c7b62ec3c4a8ea64b525da1"
+      "sha256": "251e150f4a6628a973bba46ebf75534dc1af4e7365bb2455d05fd8ecf4e2d8ef"
     },
     {
       "path": "argus/training.py",
-      "bytes": 13369,
-      "sha256": "d61d73c2b06cc4036391a370b2be5f136dabbc8fb49e89e7f038835abc1d3d1b"
+      "bytes": 13347,
+      "sha256": "bac96cbd58fd0a75245258ba11949f51b740d80348ef8835becb3986e6a73e79"
     },
     {
       "path": "argus/utils.py",
       "bytes": 746,
-      "sha256": "bcc4ffe2d728a50ad8e3f36997dbab408bd4d8e8208383c58c10f342360abbbf"
+      "sha256": "f7d6ab9cc008c9c6c179228b5affdafdd2b63657275fc6895055ebae63b5b4b3"
     },
     {
       "path": "configs/experiments/baseline.toml",
@@ -668,7 +668,7 @@
     {
       "path": "scripts/adapt_ibm_phase2.py",
       "bytes": 7724,
-      "sha256": "802c03a9fa186e7cc0511ee45d881bb8675e2063d547308cc99fc0c187605b3a"
+      "sha256": "3d2329c668d84db5e549ef4a59b21d0205e592c5760fc79083278c875352d442"
     },
     {
       "path": "scripts/analyze_elliptic.py",
@@ -692,8 +692,8 @@
     },
     {
       "path": "scripts/benchmark_t_graph_phase2.py",
-      "bytes": 11306,
-      "sha256": "302de16100ae3e0cae79fc385c8ad1d3110dfd723956f995bf0b91f598143c9e"
+      "bytes": 11363,
+      "sha256": "e0c80e36acfd69f569b0f20cead83fad7a2bc06c6f309bfc5b6ac12c3e5f7cb8"
     },
     {
       "path": "scripts/build_elliptic_plus.py",
@@ -707,8 +707,8 @@
     },
     {
       "path": "scripts/check_graph_faithfulness.py",
-      "bytes": 3173,
-      "sha256": "346e30e2fe776f29ae8bee313accc6125247151120a8aac3ce8028278a84d55b"
+      "bytes": 3242,
+      "sha256": "a1525509051a9f96f8866a3548c16e9122ad65a1bd96a07eeb76741f01c34721"
     },
     {
       "path": "scripts/check_inference_parity.py",
@@ -717,8 +717,8 @@
     },
     {
       "path": "scripts/elliptic_development.py",
-      "bytes": 6145,
-      "sha256": "fd5d86f980b0e30935a98c1dd852b90633f27f3c0dd784008de808d9f329517f"
+      "bytes": 6118,
+      "sha256": "eee1e8e301f8617763cfe269ef5f9766881db771d9f046887c8c484958a1c86a"
     },
     {
       "path": "scripts/elliptic_temporal_development.py",
@@ -733,7 +733,7 @@
     {
       "path": "scripts/export_ibm_models.py",
       "bytes": 2500,
-      "sha256": "3e5091c0a0152f76828ac63218dbaf0957c5f3e2807ed89a944540a1a26c0a8e"
+      "sha256": "bd7c4ad4e25d40ee62332980cd3f2e9849daec4515eb49612703a0fa7a0ee2c9"
     },
     {
       "path": "scripts/fuse_ibm_phase2.py",
@@ -802,8 +802,8 @@
     },
     {
       "path": "tests/integration/test_advanced_workflows.py",
-      "bytes": 6092,
-      "sha256": "eb318b7fd8523e703c45b356fe8292acf497c9e287f30bb289b8c7a3192059ff"
+      "bytes": 6135,
+      "sha256": "7dffb84109d22a3bd7e2b469948f035a1a6218a55208a1ed941e45fe50c2cfce"
     },
     {
       "path": "tests/integration/test_api.py",
@@ -823,7 +823,7 @@
     {
       "path": "tests/integration/test_phase2.py",
       "bytes": 6326,
-      "sha256": "6eff53398b732f3c304942f90a5477cbcfe3f35afba9ce9bc169fd827b631365"
+      "sha256": "c6ac35c36cf9c608c54d40f7e08913750398334da48aed61db7cdfc50761cc0b"
     },
     {
       "path": "tests/integration/test_training.py",
@@ -858,7 +858,7 @@
     {
       "path": "tests/unit/test_config.py",
       "bytes": 361,
-      "sha256": "1988fa4ba6736bb57c5435906360da659a4c2ec0c88ea23d35a458aff474455e"
+      "sha256": "cbe046659a05b2dae653b32372b3f41444de327f61fde395d05e14959b2dbe90"
     },
     {
       "path": "tests/unit/test_elliptic.py",

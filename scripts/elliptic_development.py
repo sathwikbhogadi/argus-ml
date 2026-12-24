@@ -1,7 +1,6 @@
 """Rolling development study. This script neither scores nor reads holdout predictions."""
 
 import argparse
-import json
 from pathlib import Path
 
 import numpy as np
@@ -45,10 +44,10 @@ def analyze(data):
         count, components = connected_components(adjacent, directed=False, return_labels=True)
         known = labels[rows][labels[rows] >= 0]
         connectivity.append({
-            "step": snapshot.step, "nodes": n, "edges": int(len(src)), "weak_components": count,
+            "step": snapshot.step, "nodes": n, "edges": len(src), "weak_components": count,
             "largest_fraction": float(np.bincount(components).max() / n),
             "isolate_fraction": float(np.mean((structure[rows, 0] + structure[rows, 1]) == 0)),
-            "known": int(len(known)), "positives": int(known.sum()),
+            "known": len(known), "positives": int(known.sum()),
             "prevalence": float(known.mean()) if len(known) else None,
         })
     features = {
@@ -101,7 +100,7 @@ def analyze(data):
         folds.append({
             "train_end": train_end, "calibration_end": calibration_end, "evaluation_end": evaluation_end,
             "labeled_train_prevalence": prior, "labeled_calibration_prevalence": float(labels[cal].mean()),
-            "labeled_evaluation_prevalence": float(y.mean()), "labeled_evaluation_count": int(len(y)),
+            "labeled_evaluation_prevalence": float(y.mean()), "labeled_evaluation_count": len(y),
             "topology_ks": {name: float(ks_2samp(structure[steps <= train_end, i],
                                                      structure[(steps > calibration_end) &
                                                                (steps <= evaluation_end), i]).statistic)

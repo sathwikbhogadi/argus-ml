@@ -1,6 +1,6 @@
 import pytest
 
-from argus.config import Experiment, HARDWARE
+from argus.config import HARDWARE, Experiment
 
 
 def test_profiles_and_invalid_values():

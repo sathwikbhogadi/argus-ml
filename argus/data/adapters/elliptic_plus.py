@@ -116,8 +116,8 @@ def load(root: Path, *, elliptic_root: Path | None = None) -> tuple[dict, dict]:
         parent_codes = parent.edges[0] * len(parent.ids) + parent.edges[1]
         child_codes = shared_pairs[0] * len(parent.ids) + shared_pairs[1]
         parent_overlap = {
-            "parent_fingerprint": parent.manifest["version"], "transaction_ids": int(len(common)),
-            "exact_directed_edges": int(len(np.intersect1d(parent_codes, child_codes))),
+            "parent_fingerprint": parent.manifest["version"], "transaction_ids": len(common),
+            "exact_directed_edges": len(np.intersect1d(parent_codes, child_codes)),
             "label_disagreements_on_shared_ids": int(np.count_nonzero(tx_labels[child_rows] != parent.labels[parent_rows])),
             "snapshot_disagreements_on_shared_ids": int(np.count_nonzero(steps[child_rows] != parent.steps[parent_rows])),
         }

@@ -20,7 +20,6 @@ from argus.holdout import require_open_holdout
 from argus.models.baselines import fit
 from argus.utils import json_write
 
-
 POLICIES = ("frozen", "periodic", "periodic_history", "drift", "replay")
 
 

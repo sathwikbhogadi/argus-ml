@@ -10,7 +10,7 @@ from sklearn.preprocessing import StandardScaler
 from torch import nn
 from torch.nn import functional as F
 
-from argus.config import Experiment, HARDWARE
+from argus.config import HARDWARE, Experiment
 from argus.data.adapters.elliptic import Elliptic
 from argus.graph import Snapshot, snapshots, to_pyg
 from argus.models.native_graph import GAT, GCN, SAGE, TensorGraph

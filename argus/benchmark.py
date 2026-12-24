@@ -1,18 +1,20 @@
 """Run matched configuration/seed comparisons and aggregate realized metrics."""
 
-from dataclasses import replace
 import logging
+import tomllib
+from dataclasses import replace
 from pathlib import Path
 from statistics import fmean, stdev
-import tomllib
 from uuid import uuid4
 
 from argus.config import Experiment
 from argus.data.adapters.elliptic import load
-from argus.inference import document
 from argus.holdout import require_open_holdout
+from argus.inference import document
 from argus.training import train
 from argus.utils import json_write, sha256
+
+LOGGER = logging.getLogger(__name__)
 
 
 def benchmark(path: Path, *, final: bool = False) -> Path:
@@ -51,7 +53,7 @@ def benchmark(path: Path, *, final: bool = False) -> Path:
                 directory = train(replace(case, seed=seed), final=final, data=data)
             except (ValueError, RuntimeError, OSError, ImportError) as error:
                 failed.append({"model": model, "seed": seed, "error": str(error)})
-                logging.error("%s seed %s failed: %s", model, seed, error)
+                LOGGER.error("%s seed %s failed: %s", model, seed, error)
                 continue
             label = "test" if final else "validation"
             metrics = document(directory / "metrics.json")[label]

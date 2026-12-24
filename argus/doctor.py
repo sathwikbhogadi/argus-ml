@@ -1,9 +1,9 @@
 """Measure CPU and CUDA tensor execution in the active interpreter."""
 
-from importlib.metadata import PackageNotFoundError, version
 import platform
 import shutil
 import subprocess
+from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 from typing import Any
 

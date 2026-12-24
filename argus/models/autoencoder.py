@@ -7,7 +7,7 @@ import torch
 from sklearn.preprocessing import StandardScaler
 from torch import nn
 
-from argus.config import Experiment, HARDWARE
+from argus.config import HARDWARE, Experiment
 
 
 @dataclass

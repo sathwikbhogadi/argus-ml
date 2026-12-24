@@ -12,6 +12,13 @@ from argus.utils import json_write
 
 @torch.inference_mode()
 def measure(run, seed: int = 17):
+    def predict_without(graph, history, local, indices):
+        modified = graph.clone()
+        keep = torch.ones(graph.num_edges, dtype=torch.bool)
+        keep[np.asarray(indices)] = False
+        modified.edge_index = graph.edge_index[:, keep]
+        return float(run.model(modified, history)[local].sigmoid())
+
     rows = []
     rng = np.random.default_rng(seed)
     for step in range(31, 35):
@@ -24,24 +31,19 @@ def measure(run, seed: int = 17):
         for local in selected:
             shortlist = np.flatnonzero(np.any(edges == local, axis=0))[:16]
 
-            def predict_without(indices):
-                modified = graph.clone()
-                keep = torch.ones(graph.num_edges, dtype=torch.bool)
-                keep[np.asarray(indices)] = False
-                modified.edge_index = graph.edge_index[:, keep]
-                return float(run.model(modified, history)[local].sigmoid())
-
             before = float(original[local])
-            magnitudes = [abs(before - predict_without([index])) for index in shortlist]
+            magnitudes = [
+                abs(before - predict_without(graph, history, local, [index])) for index in shortlist
+            ]
             strongest = shortlist[np.argsort(-np.asarray(magnitudes), kind="stable")[:2]]
             controls = []
             others = shortlist[~np.isin(shortlist, strongest)]
             for _ in range(5):
                 chosen = rng.choice(others, size=2, replace=False)
-                controls.append(abs(before - predict_without(chosen)))
+                controls.append(abs(before - predict_without(graph, history, local, chosen)))
             rows.append({
-                "step": step, "incident_edges_considered": int(len(shortlist)),
-                "selected_joint_delta": abs(before - predict_without(strongest)),
+                "step": step, "incident_edges_considered": len(shortlist),
+                "selected_joint_delta": abs(before - predict_without(graph, history, local, strongest)),
                 "random_joint_delta_mean": float(np.mean(controls)),
             })
     if not rows:

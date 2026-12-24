@@ -1,8 +1,8 @@
 """Prequential IBM adaptation with delayed simulator labels and matched gates."""
 import argparse
+import time
 from copy import deepcopy
 from pathlib import Path
-import time
 
 import numpy as np
 from sklearn.linear_model import SGDClassifier

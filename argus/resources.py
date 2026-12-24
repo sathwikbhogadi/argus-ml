@@ -1,11 +1,11 @@
 """Portable peak-process memory observations where the platform exposes them."""
 
 import ctypes
-from contextlib import contextmanager
-from collections.abc import Iterator
 import shutil
 import subprocess
 import sys
+from collections.abc import Iterator
+from contextlib import contextmanager
 from threading import Event, Thread
 
 

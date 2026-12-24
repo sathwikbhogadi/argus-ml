@@ -1,7 +1,7 @@
 """Observation-time graph views."""
 
-from dataclasses import dataclass
 from collections.abc import Iterator
+from dataclasses import dataclass
 
 import numpy as np
 

@@ -157,7 +157,7 @@ def run(dataset, models, seeds, fanout, target):
             elif model == "constant":
                 prior = y[train].mean()
 
-                def score(rows):
+                def score(rows, prior=prior):
                     return np.full(len(rows), prior)
             else:
                 if model == "xgboost":
@@ -183,8 +183,8 @@ def run(dataset, models, seeds, fanout, target):
                     if not raw["learner"]["generic_param"]["device"].startswith("cuda"):
                         raise RuntimeError("XGBoost did not train on CUDA")
 
-                def score(rows):
-                    if model == "isolation":
+                def score(rows, estimator=estimator, model_name=model):
+                    if model_name == "isolation":
                         return -estimator.score_samples(x[rows])
                     return estimator.predict_proba(x[rows])[:, 1]
 

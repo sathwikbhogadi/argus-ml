@@ -79,6 +79,9 @@ def account_graph(endpoints: np.ndarray, times: np.ndarray, row: int, limit: int
     return {"center": str(sender), "nodes": nodes, "edges": edges, "truncated": len(related) > limit}
 
 
+ANALYSIS_ERRORS = (OSError, RuntimeError, ValueError, TypeError, KeyError, MemoryError)
+
+
 def analyze(source: Path, directory: Path, record: dict):
     status_path = directory / "job.json"
     status = json.loads(status_path.read_text(encoding="utf-8"))
@@ -128,7 +131,7 @@ def analyze(source: Path, directory: Path, record: dict):
                       processed=manifest["rows"], review_queue=selected,
                       calibrated=record["calibrated"], model_version=record["id"])
         atomic_json(status_path, status)
-    except (OSError, RuntimeError, ValueError, TypeError, KeyError, MemoryError):
+    except ANALYSIS_ERRORS:
         (directory / "results.pending").unlink(missing_ok=True)
         status.update(state="failed", stage="Batch processing failed")
         atomic_json(status_path, status)

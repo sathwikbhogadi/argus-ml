@@ -1,13 +1,13 @@
 """Train and evaluate a frozen configuration with uniquely identified artifacts."""
 
+import platform
 from contextlib import nullcontext
 from dataclasses import asdict
 from datetime import UTC, datetime
+from importlib.metadata import version
 from pathlib import Path
-import platform
 from time import perf_counter
 from uuid import uuid4
-from importlib.metadata import version
 
 import joblib
 import numpy as np
@@ -15,12 +15,11 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 from argus.calibration import Platt, entropy
-from argus.config import Experiment, HARDWARE
+from argus.config import HARDWARE, Experiment
 from argus.data.adapters.elliptic import Elliptic, load
 from argus.evaluation import evaluate, threshold_from_validation
 from argus.graph import snapshots
-from argus.models import MODELS
-from argus.models import baselines
+from argus.models import MODELS, baselines
 from argus.resources import nvidia_memory_samples, peak_rss
 from argus.utils import digest, json_write, now, sha256
 
@@ -126,6 +125,7 @@ def _train(config, spec, directory, config_id: str, final: bool, data: Elliptic)
     start = perf_counter()
     if spec.family == "graph":
         import torch
+
         from argus.models import graph_models
 
         if HARDWARE[config.profile].device == "cuda" and torch.cuda.is_available():
@@ -141,6 +141,7 @@ def _train(config, spec, directory, config_id: str, final: bool, data: Elliptic)
             cuda_memory = torch.cuda.max_memory_allocated()
     elif spec.family == "neural":
         import torch
+
         from argus.models import autoencoder
 
         if HARDWARE[config.profile].device == "cuda" and torch.cuda.is_available():
