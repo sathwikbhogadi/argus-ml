@@ -1,10 +1,10 @@
 # Reproduce the research runs
 
-The command blocks here require local, authorized publisher inputs or existing experiment artifacts. They were used during the named research phases. Use separate output directories for repeat experiments. Start from the [fixture quickstart](../README.md) for a fresh checkout.
+The command blocks here require local, authorized publisher inputs or existing experiment artifacts. They were used during the named research phases. Run commands from the repository root and use separate output directories for repeats. The acquisition and validation scripts write working records to the ignored `datasets/metadata/` directory. Published records are kept under [dataset audit snapshots](../audits/dataset_validation.md). Start from the [fixture quickstart](../../README.md) for a fresh checkout.
 
 ## Use the real Elliptic release
 
-Review the publisher's current terms. Download from Kaggle through its official access flow. Extract `elliptic_txs_features.csv`, `elliptic_txs_classes.csv`, and `elliptic_txs_edgelist.csv` directly into `datasets/raw/elliptic`. Keep the release archive immutable and record the displayed provider version. [Official Elliptic distribution](https://www.kaggle.com/datasets/ellipticco/elliptic-data-set) · [Dataset guide](../DATASETS.md)
+Review the publisher's current terms. Download from Kaggle through its official access flow. Extract `elliptic_txs_features.csv`, `elliptic_txs_classes.csv`, and `elliptic_txs_edgelist.csv` directly into `datasets/raw/elliptic`. Keep the release archive immutable and record the displayed provider version. [Official Elliptic distribution](https://www.kaggle.com/datasets/ellipticco/elliptic-data-set) · [Dataset guide](datasets.md)
 
 ```bash
 python -m argus.cli data validate --dataset elliptic --provider-version VERSION --output artifacts/elliptic_manifest.json
@@ -12,17 +12,17 @@ python -m argus.cli graph build --dataset elliptic
 python -m argus.cli train --config configs/experiments/baseline.toml
 ```
 
-The prospective baseline scores validation only. Elliptic snapshots 35–49 are frozen and new final scoring is blocked in the CLI. [Temporal leakage audit](../TEMPORAL_LEAKAGE_AUDIT.md) · [Research follow-up and model-selection audit](elliptic_research_improvement.md) · [Advanced adapters and independent validation](independent_validation.md)
+The prospective baseline scores validation only. Elliptic snapshots 35–49 are frozen and new final scoring is blocked in the CLI. [Temporal leakage audit](../audits/temporal_leakage.md) · [Research follow-up and model-selection audit](elliptic/development_findings.md) · [Advanced adapters and independent validation](independent_validation.md)
 
 In the console, use **Data and batches** to import an IBM AML CSV for local schema validation or score up to 500 known transaction IDs from one CSV. Use **Investigation queue** to inspect or export a case with its prediction, model evidence, and review history. When an API token is configured, enter it on **System status** for the current page session.
 
 ## Deployment and publication
 
-The Docker Compose configuration is for local research. Its syntax passed validation and container execution is pending a running Docker daemon. See [Security](../SECURITY.md), [License](../LICENSE), [Data privacy](../DATA_PRIVACY.md), and [Publication readiness](../GITHUB_READINESS_REPORT.md).
+The Docker Compose configuration is for local research. Its syntax passed validation and container execution is pending a running Docker daemon. See [Security](../../SECURITY.md), [License](../../LICENSE), [Data privacy](../audits/data_privacy.md), and [Publication readiness](../audits/release_readiness.md).
 
 ## Phase 2 multi-dataset research
 
-The Phase 2 benchmarks cover simulated IBM AML transactions, static T-Finance and T-Social node anomaly labels, and Elliptic++ wallets. Start with the [final research report](../FINAL_RESEARCH_REPORT.md), [dataset manifest](../data_manifest_phase2.json), and [performance report](../PERFORMANCE_BENCHMARK_REPORT.md). Keep input releases, per-record results and checkpoint artifacts local. The original Elliptic benchmark is frozen.
+The Phase 2 benchmarks cover simulated IBM AML transactions, static T-Finance and T-Social node anomaly labels, and Elliptic++ wallets. Start with the [final research report](report.md), [dataset manifest](../audits/datasets/phase2_manifest.json), and [performance report](performance.md). Keep input releases, per-record results and checkpoint artifacts local. The original Elliptic benchmark is frozen.
 
 From the project root with the locally validated releases, run the following in PowerShell. Use sequential GPU commands on the RTX 4050.
 
@@ -50,7 +50,7 @@ Use the same module commands on Linux with your virtual environment's Python. GP
 
 ### Batch investigation console
 
-Start the API by following the [native Elliptic runbook](elliptic_runbook.md). For the built frontend, use `npm --prefix frontend run build`, then `npm --prefix frontend run preview -- --port 4173` and open `http://127.0.0.1:4173`. The Data and batches page supports validated IBM transaction CSV and Parquet. Parquet uses the canonical Arrow columns in the [IBM adapter](../argus/data/adapters/ibm_aml.py), with timezone-naive timestamps and an 8-bit integer label column. Select a validated upload and one of the available logistic checkpoints, then analyze the dataset. The queue shows up to 100 highest flagged rows. Open a flagged row to inspect its additive model evidence and bounded account graph. CSV exports cover the whole scored upload and PDF exports include a bounded summary. Access remains local.
+Start the API by following the [native Elliptic runbook](elliptic/runbook.md). For the built frontend, use `npm --prefix frontend run build`, then `npm --prefix frontend run preview -- --port 4173` and open `http://127.0.0.1:4173`. The Data and batches page supports validated IBM transaction CSV and Parquet. Parquet uses the canonical Arrow columns in the [IBM adapter](../../argus/data/adapters/ibm_aml.py), with timezone-naive timestamps and an 8-bit integer label column. Select a validated upload and one of the available logistic checkpoints, then analyze the dataset. The queue shows up to 100 highest flagged rows. Open a flagged row to inspect its additive model evidence and bounded account graph. CSV exports cover the whole scored upload and PDF exports include a bounded summary. Access remains local.
 
 The browser and native API can run independently of Docker. Docker validation requires a reachable engine before running `docker compose up --build --wait`. The Compose listener is bound to loopback.
 
@@ -72,4 +72,4 @@ $argusZip = Get-ChildItem -LiteralPath "$env:USERPROFILE\Downloads" -Filter 'Ell
 
 The console's **Entity analysis** page selects an Elliptic++ wallet model and looks up recorded held-out observations. It displays probability, entropy, evaluation snapshot and bounded observed transactions. Start the API and preview server using the native instructions above. The models and investigation index are local derived artifacts and are ignored by Git.
 
-The Windows host still requires a reachable Docker Desktop Linux engine for container verification. The sandbox rejected the approved WSL elevation request before execution. Container health is documented in the [release audit](../GITHUB_READINESS_REPORT.md).
+The Windows host still requires a reachable Docker Desktop Linux engine for container verification. The sandbox rejected the approved WSL elevation request before execution. Container health is documented in the [release audit](../audits/release_readiness.md).

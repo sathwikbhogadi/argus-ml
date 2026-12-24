@@ -2,7 +2,7 @@
 
 ## Frozen evidence
 
-The result inventory (local `artifacts/elliptic-historical-result-freeze.json`) records SHA-256 hashes for 1,720 existing result files, including unsuccessful and fixture runs. The historical audit (local `artifacts/elliptic-selection-audit.json`) reverified every hash. The [previous holdout analysis](elliptic_results.md) remains the record for snapshots 35–49. New benchmarking and training reject final scoring for Elliptic, and its new adaptation runs end by snapshot 34. Historical artifacts and the existing checkpoint remain readable for review.
+The result inventory (local `artifacts/elliptic-historical-result-freeze.json`) records SHA-256 hashes for 1,720 existing result files, including unsuccessful and fixture runs. The historical audit (local `artifacts/elliptic-selection-audit.json`) reverified every hash. The [previous holdout analysis](results.md) remains the record for snapshots 35–49. New benchmarking and training reject final scoring for Elliptic, and its new adaptation runs end by snapshot 34. Historical artifacts and the existing checkpoint remain readable for review.
 
 ## Baselines and why the temporal model struggled
 

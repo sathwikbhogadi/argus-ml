@@ -23,7 +23,7 @@ jobs:
       - run: python -m pip check
       - run: python -m pytest -q
       - run: python -m scripts.smoke_release
-      - run: ruff check argus api scripts tests
+      - run: ruff check .
   console:
     runs-on: ubuntu-latest
     defaults:

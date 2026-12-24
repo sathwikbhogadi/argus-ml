@@ -1,14 +1,14 @@
 # ARGUS v0.1.0-alpha release readiness
 
-**Source candidate prepared for approval.** This alpha is a local research preview with a synthetic quickstart. Python packages represent the version as `0.1.0a0`. Git commits, tags, pushes and publication remain pending approval.
+This audit covers the v0.1.0-alpha source candidate and its synthetic quickstart. Python packages represent the version as `0.1.0a0`. Public release publication requires approval.
 
 ## Candidate file audit
 
-The [release manifest](RELEASE_MANIFEST.json) lists the exact Git-eligible candidate paths and SHA-256 hashes, with LF-normalized text and byte-exact PNGs. The manifest excludes its own hash. The audit considered tracked and non-ignored untracked paths. The Git index was empty. Credential-signature checks found no matches in eligible source, configuration, documentation or metadata. The audit also checked common credential filenames, binary and archive suffixes, symlinks, repository scope and file size.
+The [release manifest](../../RELEASE_MANIFEST.json) lists the exact Git-eligible candidate paths and SHA-256 hashes, with LF-normalized text and byte-exact PNGs. The manifest excludes its own hash. The audit considered tracked and non-ignored untracked paths. The initial inventory audit started from an empty Git index. Credential-signature checks found no matches in eligible source, configuration, documentation or metadata. The audit also checked common credential filenames, binary and archive suffixes, symlinks, repository scope and file size.
 
 The candidate includes source, configurations, tests, aggregate model metrics, dataset acquisition metadata and two fixture screenshots. It excludes raw and processed datasets, record-level predictions, checkpoints, environment files, local databases, logs, installed dependencies, and real-data images. Ignore checks covered those paths and common credential and model artifact extensions. The two refreshed screenshots were captured from the same synthetic workflow verified in Chromium.
 
-The code license is [MIT](LICENSE). IBM documents the IBM AML CSVs under CDLA-Sharing-1.0. Redistribution permission was not verified for the other publisher datasets. The source candidate contains none of the publisher datasets. [Dataset license and access review](DATASETS.md#release-redistribution-review)
+The code license is [MIT](../../LICENSE). IBM documents the IBM AML CSVs under CDLA-Sharing-1.0. Redistribution permission was not verified for the other publisher datasets. The source candidate contains none of the publisher datasets. [Dataset license and access review](../research/datasets.md#release-redistribution-review)
 
 ## Verification
 
@@ -23,9 +23,9 @@ The code license is [MIT](LICENSE). IBM documents the IBM AML CSVs under CDLA-Sh
 | Installation instructions | The Windows virtual environment was created. The PyTorch index returned no CPU wheel to this shell. The clean check used locally installed dependencies. The Bash installer syntax passed. |
 | Dependency compatibility | `pip check` passed. The frontend lockfile installed cleanly from cache. |
 | Compose configuration | Configuration validation passed. Engine execution is outstanding. |
-| GitHub Actions | Read-only checkout workflows cover Windows/Linux fixture tests, synthetic CLI smoke, frontend build, external advisory checks and container smoke. Hosted jobs have not executed. |
+| GitHub Actions | Read-only checkout workflows cover Windows and Linux fixture tests, synthetic CLI smoke, frontend build, source manifest verification, external advisory checks, and container smoke. |
 
-[Synthetic overview](docs/screenshots/fixture-overview.png) · [Synthetic network](docs/screenshots/fixture-network.png) · [Benchmarks](docs/release_benchmarks.json) · [Changelog](CHANGELOG.md)
+[Synthetic overview](../development/screenshots/fixture-overview.png) · [Synthetic network](../development/screenshots/fixture-network.png) · [Benchmarks](../research/benchmark_summary.json) · [Changelog](../../CHANGELOG.md)
 
 ## Outstanding items
 
@@ -36,4 +36,4 @@ The code license is [MIT](LICENSE). IBM documents the IBM AML CSVs under CDLA-Sh
 | DGraph-Fin | Externally blocked. Real-data validation requires an authorized publisher release. Synthetic adapter tests remain in the suite. |
 | Publication | Awaiting approval of the candidate files and this audit. |
 
-Risk estimates support human investigation under the stated research protocols. The preview is unsuitable for production financial decisions or independent attribution of criminal conduct. [Limitations](ETHICS_AND_LIMITATIONS.md) · [Security](SECURITY.md)
+Risk estimates support human investigation under the stated research protocols. The preview is unsuitable for production financial decisions or independent attribution of criminal conduct. [Limitations](../research/ethics_and_limitations.md) · [Security](../../SECURITY.md)

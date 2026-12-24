@@ -11,6 +11,7 @@ from scripts.acquire_phase2 import extract_member, sha
 def acquire(archive: Path, raw: Path, inventory: Path, record: Path):
     expected = {PurePosixPath(path).name: value for path, value in
                 json.loads(inventory.read_text(encoding="utf-8"))["elliptic_plus"]["pointers"].items()}
+    raw.parent.mkdir(parents=True, exist_ok=True)
     if shutil.disk_usage(raw.parent).free < 3 * 1024**3:
         raise OSError("At least 3 GiB free required to stage Elliptic++")
     with ZipFile(archive) as package:
@@ -32,9 +33,14 @@ def acquire(archive: Path, raw: Path, inventory: Path, record: Path):
             print(name, "publisher hash matched", flush=True)
     result = {"source": "https://github.com/git-disl/EllipticPlusPlus", "archive": archive.name,
               "archive_sha256": sha(archive), "publisher_lfs_hash_match": True, "files": items}
+    record.parent.mkdir(parents=True, exist_ok=True)
     record.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
-    acquire(Path(sys.argv[1]), Path("datasets/raw/elliptic-plus"), Path("data_manifest_phase2.json"),
-            Path("datasets/metadata/elliptic-plus-acquisition.json"))
+    acquire(
+        Path(sys.argv[1]),
+        Path("datasets/raw/elliptic-plus"),
+        Path("docs/audits/datasets/phase2_manifest.json"),
+        Path("datasets/metadata/elliptic-plus-acquisition.json"),
+    )

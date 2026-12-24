@@ -22,7 +22,7 @@ Verified all edge endpoints against their snapshot membership at those cutoffs. 
 - **Delayed feedback.** Prequential experiments reveal the known provider labels after a simulated two-snapshot delay. Recent and historical promotion gates are separate from a candidate's training rows. Predictions precede any update for the same observed snapshot.
 - **Holdout controls.** Evaluation settings and variants are frozen in the experiment configuration. Interpret holdout scores descriptively for the locked comparisons. Additional tuning after inspecting these scores would require a new validation/holdout design.
 
-The complete raw hashes and counts are recorded in the [data manifest](data_manifest.json). The cutoff-specific audit is in `artifacts/elliptic_temporal_audit.json`. The code tests fit-only scaling, masking, future-feature and future-edge exclusion, temporal checkpoint reconstruction, and delayed-label boundaries.
+The complete raw hashes and counts are recorded in the [data manifest](datasets/elliptic_manifest.json). The cutoff-specific audit is in `artifacts/elliptic_temporal_audit.json`. The code tests fit-only scaling, masking, future-feature and future-edge exclusion, temporal checkpoint reconstruction, and delayed-label boundaries.
 
 A direct real-checkpoint replay through snapshot 34 changed 67,504 future feature rows and reversed 77,512 future payment edges in memory. All 136,265 already-observable model scores were exactly equal across both runs. The checkpoint scaler's fitted mean matched the training-only mean. Checkpoint check (local `artifacts/elliptic_checkpoint_leakage_check.json`)
 

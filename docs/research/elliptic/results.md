@@ -2,7 +2,7 @@
 
 ## Design
 
-All registered model families ran at seeds 17, 31, and 47 in each protocol (66 primary fits). Both protocols score the same held-out snapshots 35–49 and the same 16,670 known labels, including 1,083 illicit labels. Their training windows and feature availability differ. The prospective primary feature is the observed snapshot index, with sparse end-of-snapshot graph structure supplied to graph encoders. The retrospective benchmark uses the original 166 columns, including the 72 backward/forward neighbor aggregates, and follows the published 1–34 training boundary. [Frozen plan](../configs/experiments/elliptic/holdout_freeze.md) · [Source methodology](https://arxiv.org/pdf/1908.02591)
+All registered model families ran at seeds 17, 31, and 47 in each protocol (66 primary fits). Both protocols score the same held-out snapshots 35–49 and the same 16,670 known labels, including 1,083 illicit labels. Their training windows and feature availability differ. The prospective primary feature is the observed snapshot index, with sparse end-of-snapshot graph structure supplied to graph encoders. The retrospective benchmark uses the original 166 columns, including the 72 backward/forward neighbor aggregates, and follows the published 1–34 training boundary. [Frozen plan](holdout_freeze.md) · [Source methodology](https://arxiv.org/pdf/1908.02591)
 
 | Model | Prospective AP ± SD | Prospective F1 | Retrospective AP ± SD | Retrospective F1 |
 |---|---:|---:|---:|---:|

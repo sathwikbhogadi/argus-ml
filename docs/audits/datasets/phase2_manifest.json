@@ -1,19 +1,19 @@
 {
-  "elliptic_frozen_manifest": "data_manifest.json",
+  "elliptic_frozen_manifest": "docs/audits/datasets/elliptic_manifest.json",
   "ibm_aml": {
-    "acquisition": "datasets/metadata/ibm-aml-acquisition.json",
-    "validation": "datasets/metadata/ibm-hi-small-validation.json",
+    "acquisition": "docs/audits/datasets/ibm-aml-acquisition.json",
+    "validation": "docs/audits/datasets/ibm-hi-small-validation.json",
     "license": "CDLA-Sharing-1.0",
     "synthetic": true
   },
   "tfinance": {
-    "acquisition": "datasets/metadata/tfinance-acquisition.json",
-    "validation": "datasets/metadata/tfinance-validation.json",
+    "acquisition": "docs/audits/datasets/tfinance-acquisition.json",
+    "validation": "docs/audits/datasets/tfinance-validation.json",
     "license": "Data redistribution terms unverified"
   },
   "tsocial": {
-    "acquisition": "datasets/metadata/tsocial-acquisition.json",
-    "validation": "datasets/metadata/tsocial-validation.json",
+    "acquisition": "docs/audits/datasets/tsocial-acquisition.json",
+    "validation": "docs/audits/datasets/tsocial-validation.json",
     "license": "Data redistribution terms unverified"
   },
   "elliptic_plus": {
@@ -57,8 +57,8 @@
       }
     },
     "independent_of_elliptic": false,
-    "acquisition": "datasets/metadata/elliptic-plus-acquisition.json",
-    "validation": "datasets/metadata/elliptic-plus-validation.json"
+    "acquisition": "docs/audits/datasets/elliptic-plus-acquisition.json",
+    "validation": "docs/audits/datasets/elliptic-plus-validation.json"
   },
   "dgraph_fin": {
     "status": "externally blocked; no complete release archive or NPZ found"

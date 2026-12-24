@@ -1,8 +1,5 @@
 /.venv/
-/datasets/raw/
-/datasets/fixtures/
-/datasets/processed/
-/datasets/metadata/local/
+/datasets/
 /results/
 /artifacts/
 /frontend/node_modules/

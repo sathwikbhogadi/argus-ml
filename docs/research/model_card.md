@@ -1,6 +1,6 @@
 # ARGUS model card
 
-The implemented task scores Bitcoin transaction nodes at a released Elliptic snapshot boundary. The prospective primary model input is the snapshot index and the observed payment graph. The retrospective model input is the 166-field release convention. A frozen seed-17 prospective GCN is wired into the local console. In the real held-out comparison the strict GCN and temporal GNN ranked below the time-only Logistic Regression baseline. [Real Elliptic results](docs/elliptic_results.md)
+The implemented task scores Bitcoin transaction nodes at a released Elliptic snapshot boundary. The prospective primary model input is the snapshot index and the observed payment graph. The retrospective model input is the 166-field release convention. A frozen seed-17 prospective GCN is wired into the local console. In the real held-out comparison the strict GCN and temporal GNN ranked below the time-only Logistic Regression baseline. [Real Elliptic results](elliptic/results.md)
 
 Risk scores may be validation-fitted Platt estimates, uncalibrated classifier scores, or training anomaly percentiles. The metadata declares which applies. Entropy is provided for calibrated probability outputs. Review thresholds are selected by validation F1 for prospective runs. Feature replacement and bounded edge deletion report score sensitivity. In this held-out release Platt calibration lowered Brier error against the raw weighted GCN. Evaluation is limited to the curated Elliptic release and known-label cohort.
 

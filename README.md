@@ -6,9 +6,9 @@
 
 **v0.1.0-alpha** is an open-source research preview for evaluating temporal graph models, transaction and wallet risk scores, and delayed-label adaptation. ARGUS pairs an experiment pipeline with a local investigation console. Scores support human review and cannot establish criminal activity.
 
-![ARGUS overview with a generated synthetic fixture](docs/screenshots/fixture-overview.png)
+![ARGUS overview with a generated synthetic fixture](docs/development/screenshots/fixture-overview.png)
 
-[Investigation network screenshot](docs/screenshots/fixture-network.png) · [Architecture](docs/architecture.md) · [Changelog](CHANGELOG.md) · [Release manifest](RELEASE_MANIFEST.json)
+[Investigation network screenshot](docs/development/screenshots/fixture-network.png) · [Documentation index](docs/README.md) · [Architecture](docs/development/architecture.md) · [Changelog](CHANGELOG.md) · [Release manifest](RELEASE_MANIFEST.json)
 
 ## Get started with synthetic data
 
@@ -67,7 +67,7 @@ Open [the local console](http://127.0.0.1:4173). It proxies API requests to loop
 | T-Social, static node anomalies | GraphSAGE 0.17690 in one seed, logistic regression 0.07283 |
 | Elliptic++, chronological wallet observations | Temporal GraphSAGE 0.55557, static relational GraphSAGE 0.55062 |
 
-Each result belongs to its stated task and feature protocol. Elliptic++ shares the original Elliptic transaction graph. IBM AML labels come from a simulator. Seed spread limits the temporal conclusion on the wallet task. [Aggregate benchmark data](docs/release_benchmarks.json) · [Research report](FINAL_RESEARCH_REPORT.md) · [Leakage audit](TEMPORAL_LEAKAGE_AUDIT.md)
+Each result belongs to its stated task and feature protocol. Elliptic++ shares the original Elliptic transaction graph. IBM AML labels come from a simulator. Seed spread limits the temporal conclusion on the wallet task. [Aggregate benchmark data](docs/research/benchmark_summary.json) · [Research report](docs/research/report.md) · [Leakage audit](docs/audits/temporal_leakage.md)
 
 ## Research data and release limits
 
@@ -75,6 +75,6 @@ The preview includes source, fixture tooling, configurations, aggregate results,
 
 The investigation console supports local Elliptic transaction review, IBM CSV/Parquet batch review, and historical Elliptic++ wallet lookups from validated artifacts. Docker runtime, current online advisory coverage, and real DGraph-Fin validation remain outstanding.
 
-[Research reproduction](docs/reproducing_research.md) · [Dataset access and licensing](DATASETS.md) · [Model card](MODEL_CARD.md) · [Ethics and limitations](ETHICS_AND_LIMITATIONS.md) · [Security](SECURITY.md) · [Release audit](GITHUB_READINESS_REPORT.md)
+[Research reproduction](docs/research/reproduction.md) · [Dataset access and licensing](docs/research/datasets.md) · [Model card](docs/research/model_card.md) · [Ethics and limitations](docs/research/ethics_and_limitations.md) · [Security](SECURITY.md) · [Release audit](docs/audits/release_readiness.md)
 
 The project code is available under [MIT](LICENSE). Cite the preview using [CITATION.cff](CITATION.cff).

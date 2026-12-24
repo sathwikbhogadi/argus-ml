@@ -1,6 +1,6 @@
 # ARGUS experiment protocol
 
-Status: the first real-data comparison is frozen to the validated release and the recorded configurations in [holdout_freeze.md](configs/experiments/elliptic/holdout_freeze.md). The [validation report](DATA_VALIDATION_REPORT.md) records coverage and input fingerprints.
+Status: the first real-data comparison is frozen to the validated release and the recorded configurations in [holdout_freeze.md](elliptic/holdout_freeze.md). The [validation report](../audits/dataset_validation.md) records coverage and input fingerprints.
 
 ## Populations and observability
 

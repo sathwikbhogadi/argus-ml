@@ -1,4 +1,17 @@
-# Project status
+# Project plan and status
+
+## Development milestones
+
+1. Audit environment and establish a local package with CLI, registries, and hardware profiles.
+2. Verify and acquire Elliptic. Validate immutable raw CSVs, record file hashes and coverage, then construct distinct prospective and benchmark graph views.
+3. Train fixed classical and anomaly baselines. Save run manifests, evaluation outputs, and trusted local model artifacts.
+4. Train static PyG and snapshot-temporal models. Compare matched splits before extending to pretraining, fusion, calibration, and explanation faithfulness.
+5. Run prequential delayed-label comparisons. Record drift indicators, candidate metrics, decisions, and rollback versions.
+6. Validate optional dataset adapters against permitted releases. Keep them outside the critical path.
+7. Serve trusted artifacts through bounded investigation APIs. Connect local replay, feedback, and the investigation console.
+8. Run matched research comparisons and ablations. Measure resource costs and verify deployment and publication readiness.
+
+## Initial Elliptic milestones
 
 | Stage | Status | Evidence or remaining acceptance work |
 |---|---|---|
@@ -23,11 +36,11 @@
 | 18 Deployment | BLOCKED | Compose validated and the hosted checkpoint-backed container smoke is configured. Docker Desktop cannot open a Linux engine pipe on the current Windows host, which lacks WSL. |
 | 19 Release readiness | IMPLEMENTED | Local Elliptic runbook, artifact links, model card, research report, and release evidence updated. Container execution, external dependency advisories, and publication review remain open. |
 
-[Environment](ENVIRONMENT_REPORT.md) · [Experiment evidence](EXPERIMENT_REPORT.md) · [Research protocol](EXPERIMENT_PROTOCOL.md) · [Development plan](DEVELOPMENT_PLAN.md)
+[Environment](environment.md) · [Experiment evidence](../research/experiment_runs.md) · [Research protocol](../research/protocol.md)
 
-See the [real Elliptic results](docs/elliptic_results.md), [data validation report](DATA_VALIDATION_REPORT.md), and [local reproduction runbook](docs/elliptic_runbook.md).
+See the [real Elliptic results](../research/elliptic/results.md), [data validation report](../audits/dataset_validation.md), and [local reproduction runbook](../research/elliptic/runbook.md).
 
-## Phase 2 stage tracker
+## Interim Phase 2 tracker
 
 | Stage | Status | Evidence or remaining gate |
 |---|---|---|
@@ -42,9 +55,9 @@ See the [real Elliptic results](docs/elliptic_results.md), [data validation repo
 | 9. Testing and security | VALIDATED / BLOCKED | 44 native tests passed. Browser checks passed at desktop and 390 px, including IBM case graph. Model parity and artifact checks passed. External advisory services are blocked in the sandbox. |
 | 10. Docker | BLOCKED | Compose syntax passed; Windows engine is unavailable and WSL is absent. |
 | 11. Research documentation | VALIDATED | Phase 2 results and limitations recorded in the research, dataset and performance reports. |
-| 12. GitHub readiness | BLOCKED | Advisory scan and Docker execution remain release gates. See the [readiness report](GITHUB_READINESS_REPORT.md). |
+| 12. GitHub readiness | BLOCKED | Advisory scan and Docker execution remain release gates. See the [readiness report](../audits/release_readiness.md). |
 
-[Phase 2 research report](FINAL_RESEARCH_REPORT.md) ? Experiment artifacts (local `results/phase2-final/`) ? [Dataset manifest](data_manifest_phase2.json)
+[Phase 2 research report](../research/report.md) · Experiment artifacts (local `results/phase2-final/`) · [Dataset manifest](../audits/datasets/phase2_manifest.json)
 
 ## Final release work
 
@@ -59,4 +72,8 @@ See the [real Elliptic results](docs/elliptic_results.md), [data validation repo
 | Docker runtime | EXTERNALLY_BLOCKED | No engine. Authorized WSL elevation request was rejected by the sandbox. Compose config passed. |
 | Dependency advisory audit | EXTERNALLY_BLOCKED | npm advisory endpoint inaccessible, Python advisory tooling could not be installed from the configured index. |
 
-The official transaction and wallet data and all derived record artifacts remain local. [Release readiness](GITHUB_READINESS_REPORT.md)
+The official transaction and wallet data and all derived record artifacts remain local. [Release readiness](../audits/release_readiness.md)
+
+## Continuing research
+
+Phase 2 complete-data runs keep separate output roots and preserve the frozen Elliptic test set. Future IBM AML and T-Finance experiments should use development windows or independently established holdouts. Broader IBM network analysis and additional T-Social seeds remain extensions. [Experiment protocol](../research/protocol.md)

@@ -52,6 +52,7 @@ def acquire(downloads, raw, metadata, selection):
     before = source.stat()
     folder = raw / selection
     destination = folder / ("HI-Small_Trans.csv" if ibm else selection)
+    raw.mkdir(parents=True, exist_ok=True)
     if shutil.disk_usage(raw).free < (6 if selection == "tsocial" else 2) * 1024**3:
         raise OSError("Insufficient disk space for extraction")
     with ZipFile(source) as archive:

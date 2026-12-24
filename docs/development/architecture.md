@@ -26,4 +26,4 @@ FastAPI chooses one active transaction run at startup, verifies its checkpoint a
 - Elliptic++ builds wallet and transaction node types with timestamped incidence edges. The wallet console reads a local index of model predictions for held-out observations and exposes bounded observed relationship context.
 - T-Finance and T-Social use memory-mapped graph views and bounded neighborhood sampling for static benchmarks.
 
-The native console and API run on loopback. Docker runtime and security advisory validation are outstanding for the preview. [Release audit](../GITHUB_READINESS_REPORT.md)
+The native console and API run on loopback. Docker runtime and security advisory validation are outstanding for the preview. [Release audit](../audits/release_readiness.md)

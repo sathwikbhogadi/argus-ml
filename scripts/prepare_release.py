@@ -9,8 +9,11 @@ from pathlib import Path
 MANIFEST = "RELEASE_MANIFEST.json"
 VERSION = "v0.1.0-alpha"
 MAX_BYTES = 1024 * 1024
-FIXTURE_IMAGES = {"docs/screenshots/fixture-overview.png", "docs/screenshots/fixture-network.png"}
-PRIVATE_ROOTS = {"artifacts", "results", "build", "dist"}
+FIXTURE_IMAGES = {
+    "docs/development/screenshots/fixture-overview.png",
+    "docs/development/screenshots/fixture-network.png",
+}
+PRIVATE_ROOTS = {"artifacts", "datasets", "results", "build", "dist"}
 ARTIFACT_SUFFIXES = {".csv", ".parquet", ".sqlite", ".sqlite3", ".db", ".zip", ".gz", ".7z", ".pkl",
                      ".joblib", ".pt", ".pth", ".ckpt", ".safetensors", ".npy", ".npz", ".whl",
                      ".key", ".pem", ".p12", ".pfx", ".log", ".har", ".ipynb"}
@@ -50,10 +53,8 @@ def validated_inventory(root: Path) -> list[dict]:
     result = []
     for name in entries(root):
         path = root / name
-        allowed_metadata = name.startswith("datasets/metadata/") and path.suffix == ".json"
         if (path.is_symlink() or not path.is_file() or not path.resolve().is_relative_to(root.resolve())
-                or name.split("/")[0] in PRIVATE_ROOTS or
-                (name.startswith("datasets/") and not allowed_metadata)
+                or name.split("/")[0] in PRIVATE_ROOTS
                 or path.suffix.lower() in ARTIFACT_SUFFIXES or path.name.lower() in PRIVATE_FILENAMES
                 or (path.name.startswith(".env") and name != ".env.example")
                 or path.stat().st_size > MAX_BYTES):

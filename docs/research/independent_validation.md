@@ -1,6 +1,6 @@
 # Advanced adapters and external release validation
 
-The new adapters parse the publisher's schema, validate labels and relationships, and fingerprint inputs. Automated tests use marked local fixtures. Subsequent phases validated IBM AML, T-Finance, T-Social, and Elliptic++ locally. DGraph-Fin still lacks a verified publisher release. See the [research report](../FINAL_RESEARCH_REPORT.md) for the completed comparisons.
+The new adapters parse the publisher's schema, validate labels and relationships, and fingerprint inputs. Automated tests use marked local fixtures. Subsequent phases validated IBM AML, T-Finance, T-Social, and Elliptic++ locally. DGraph-Fin still lacks a verified publisher release. See the [research report](report.md) for the completed comparisons.
 
 | Release | Unit and target | Permitted protocol |
 |---|---|---|
