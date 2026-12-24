@@ -12,8 +12,8 @@
     "private review state and logs",
     "environments and third-party dependencies"
   ],
-  "file_count": 169,
-  "total_bytes": 1242674,
+  "file_count": 170,
+  "total_bytes": 1247382,
   "files": [
     {
       "path": ".dockerignore",
@@ -72,8 +72,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5273,
-      "sha256": "d06ae44a170b0be48b24399ced4d1ed15852efeae16f654541c7b59340ea5eac"
+      "bytes": 7418,
+      "sha256": "fc26a05504e937e4c28c6e7377f4f7a0d8281d979a88145d59dc7859ad22763e"
     },
     {
       "path": "SECURITY.md",
@@ -362,8 +362,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 1796,
-      "sha256": "fa1b3a04f55fe6928a07fd1b9ca14e8ce429345878ac396f8b48df62d0b26d76"
+      "bytes": 1817,
+      "sha256": "2a3a4177c41c9b2da2cf57e8cdfdb9574c0047d0646befc79af9b3aae8308e07"
     },
     {
       "path": "docs/audits/data_privacy.md",
@@ -449,6 +449,11 @@
       "path": "docs/development/project_status.md",
       "bytes": 9342,
       "sha256": "b8270a7a3590963f96e44141f349a39b6a5e9b59aac5746ebbd2de27eb33a25c"
+    },
+    {
+      "path": "docs/development/quickstart.md",
+      "bytes": 2542,
+      "sha256": "004f5be4a4411781395535bbab3077eeb0c0c650eab493df8ddd6eaa94ae17c5"
     },
     {
       "path": "docs/development/screenshots/fixture-network.png",

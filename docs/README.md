@@ -1,6 +1,6 @@
 # ARGUS documentation
 
-Start with the [repository quickstart](../README.md) for a synthetic run. Use the [research reproduction guide](research/reproduction.md) for commands that require publisher datasets or existing artifacts.
+Start with the [synthetic console quick-start](development/quickstart.md) for a synthetic run. Use the [research reproduction guide](research/reproduction.md) for commands that require publisher datasets or existing artifacts.
 
 ## Research
 

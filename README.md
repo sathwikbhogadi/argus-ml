@@ -1,52 +1,104 @@
-# ARGUS
+<h1 align="center">ARGUS</h1>
+<p align="center">
+  <strong>Adaptive Temporal Graph Intelligence for Financial Crime Detection</strong><br>
+  <em>See beyond the transaction.</em>
+</p>
+<p align="center">
+  <a href="https://www.python.org/downloads/"><img alt="Python 3.11" src="https://img.shields.io/badge/Python-3.11-3776AB"></a>
+  <a href="https://pytorch.org/"><img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-models-EE4C2C"></a>
+  <a href="https://github.com/sathwikbhogadi/argus-ml/actions/workflows/ci.yml"><img alt="ARGUS fixture checks" src="https://github.com/sathwikbhogadi/argus-ml/actions/workflows/ci.yml/badge.svg"></a>
+</p>
 
-**Adaptive Temporal Graph Intelligence for Financial Crime Detection**
+<p align="center">
+  <img src="docs/development/screenshots/fixture-overview.png" alt="ARGUS investigation dashboard with transaction trends, screening outcomes, a review queue, and model evaluation" width="1000"><br>
+  <em>The local investigation console running on the synthetic quick-start fixture.</em>
+</p>
 
-*See beyond the transaction.*
+## Overview
 
-**v0.1.0-alpha** is an open-source research preview for evaluating temporal graph models, transaction and wallet risk scores, and delayed-label adaptation. ARGUS pairs an experiment pipeline with a local investigation console. Scores support human review and cannot establish criminal activity.
+ARGUS is a **v0.1.0-alpha research preview** for studying how graph structure, time, and delayed labels affect financial risk screening. It pairs a reproducible experiment pipeline with a local console for exploring transaction neighborhoods, reviewing wallet and transaction scores, and inspecting recorded model evidence.
 
-![ARGUS overview with a generated synthetic fixture](docs/development/screenshots/fixture-overview.png)
+Use it to compare methods on chronological holdouts, prototype human review workflows for transaction alerts, or study how drift and delayed feedback affect a model over time. Model scores support investigation and cannot establish criminal activity.
 
-[Investigation network screenshot](docs/development/screenshots/fixture-network.png) · [Documentation index](docs/README.md) · [Architecture](docs/development/architecture.md) · [Changelog](CHANGELOG.md) · [Release manifest](RELEASE_MANIFEST.json)
+## System architecture
 
-## Get started with synthetic data
+```mermaid
+flowchart TB
+    subgraph Research["Research pipeline"]
+        direction LR
+        Data["Publisher data or fixture"] --> Graph["Validated snapshots and event graphs"]
+        Graph --> Fit["Training and held-out evaluation"]
+        Fit --> Runs["Checkpoints and metrics"]
+    end
+    subgraph Investigation["Local investigation"]
+        direction LR
+        API["FastAPI scoring and evidence"] --> Console["React console"]
+        Console --> Review[("SQLite review state")]
+    end
+    Research --> Investigation
+```
 
-Use CPython 3.11 and Node.js 24. The commands create a project-local virtual environment and fetch dependencies from the package indexes. CPU runs the quickstart. Select a compatible CUDA wheel for GPU experiments. [PyTorch wheel compatibility](https://pytorch.org/get-started/previous-versions/)
+[Architecture and dataset-specific data flows](docs/development/architecture.md)
 
-PowerShell
+## Machine learning capabilities
+
+- **Benchmarking** with classical classifiers, anomaly baselines, static GCN, GraphSAGE and GAT, and temporal graph or event-history models.
+- **Observation-time evaluation** with chronological splits, bounded graph neighborhoods, leakage checks, and a frozen Elliptic holdout.
+- **Model evidence** through calibration, predictive entropy, and feature or edge sensitivity where supported.
+- **Delayed-feedback experiments** with drift monitoring, frozen and adaptive policies, replay, promotion gates, and persistent IBM AML rollback.
+
+## Selected benchmark results
+
+Held-out average precision (AP). Each row retains its own label, feature, and split protocol.
+
+| Frozen Elliptic transaction protocol | Selected test AP |
+|---|---|
+| Strict prospective | Logistic regression **0.0912**, GCN 0.0770, temporal GNN 0.0603 |
+| Retrospective, wider release features | XGBoost **0.8086** |
+
+| Additional dataset and evaluation | Selected test AP |
+|---|---|
+| IBM AML HI-Small, chronological simulated transactions | History MLP **0.01383**, XGBoost 0.01352, prevalence 0.00177 |
+| T-Finance, static account anomalies | XGBoost **0.82505**, GAT 0.81834 |
+| T-Social, static node anomalies | GraphSAGE **0.17690** (one seed), logistic regression 0.07283 |
+| Elliptic++, chronological wallet observations | Temporal GraphSAGE **0.55557**, static relational GraphSAGE 0.55062 |
+
+Values are means where multiple seeds were run. The strict Elliptic logistic baseline outranked both graph variants shown, and the small Elliptic++ temporal gain should be read alongside its seed spread. [Elliptic results](docs/research/elliptic/results.md) · [Aggregate results](docs/research/benchmark_summary.json)
+
+## Datasets
+
+| Dataset | Task evaluated |
+|---|---|
+| Elliptic | Transaction classification on directed Bitcoin payment snapshots |
+| Elliptic++ | Wallet classification with an observation cutoff on a graph that shares Elliptic transactions |
+| IBM AML HI-Small | Chronological classification of simulated transaction edges |
+| T-Finance | Static financial account anomaly classification |
+| T-Social | Static social-network anomaly classification and graph sampling |
+
+The DGraph-Fin adapter has synthetic test coverage. Obtain publisher data separately under its terms. The synthetic quick-start requires no publisher downloads. [Dataset access, provenance, and licensing](docs/research/datasets.md)
+
+## Technology stack
+
+- **ML and data** · Python 3.11, PyTorch, PyTorch Geometric, scikit-learn, XGBoost, NumPy, and PyArrow
+- **Investigation console** · FastAPI, React, TypeScript, Vite, and SQLite
+
+## Quick start
+
+Use CPython 3.11 and Node.js 24. From the repository root in PowerShell, install the CPU dependencies and start the API with a freshly trained synthetic fixture.
 
 ```powershell
 python -m venv .venv
-$argusPython = '.\.venv\Scripts\python.exe'
-& $argusPython -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
-& $argusPython -m pip install -e '.[core,graph,api,dev]'
-& $argusPython -m scripts.smoke_release --output artifacts/alpha-fixture
-& $argusPython -m pytest -q --basetemp artifacts/alpha-pytest
-$argusFixture = Get-Content artifacts/alpha-fixture/server.json | ConvertFrom-Json
-$env:ARGUS_RUN = $argusFixture.run
-$env:ARGUS_BENCHMARK = $argusFixture.benchmark
-$env:ARGUS_DRIFT_EVENTS = $argusFixture.drift
+$python = '.\.venv\Scripts\python.exe'
+& $python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+& $python -m pip install -e '.[core,graph,api,dev]'
+& $python -m scripts.smoke_release
+$fixture = Get-Content artifacts/alpha-fixture/server.json | ConvertFrom-Json
+$env:ARGUS_RUN = $fixture.run
 $env:ARGUS_TRUST_LOCAL_PICKLE = '1'
-& $argusPython -m argus.cli serve
+& $python -m argus.cli serve
 ```
 
-Bash
-
-```bash
-bash scripts/install.sh cpu
-.venv/bin/python -m scripts.smoke_release --output artifacts/alpha-fixture
-.venv/bin/python -m pytest -q --basetemp artifacts/alpha-pytest
-export ARGUS_RUN="$(.venv/bin/python -c 'import json; print(json.load(open("artifacts/alpha-fixture/server.json"))["run"])')"
-export ARGUS_BENCHMARK="$(.venv/bin/python -c 'import json; print(json.load(open("artifacts/alpha-fixture/server.json"))["benchmark"])')"
-export ARGUS_DRIFT_EVENTS="$(.venv/bin/python -c 'import json; print(json.load(open("artifacts/alpha-fixture/server.json"))["drift"])')"
-export ARGUS_TRUST_LOCAL_PICKLE=1
-.venv/bin/python -m argus.cli serve
-```
-
-The smoke script generates a synthetic graph, fits classical and graph models, and verifies validation, scoring, evidence, replay, benchmarking, and adaptation through the CLI. Use a fresh smoke output directory for each run. The pickle opt-in trusts the local checkpoint generated by this quickstart.
-
-In a second terminal from the project root
+The pickle opt-in applies to the checkpoint generated by this local fixture. In a second terminal, build and start the console. Use `npm.cmd` in PowerShell.
 
 ```bash
 npm --prefix frontend ci --no-audit --no-fund
@@ -54,27 +106,35 @@ npm --prefix frontend run build
 npm --prefix frontend run preview -- --port 4173
 ```
 
-Open [the local console](http://127.0.0.1:4173). It proxies API requests to loopback port 8000. The two release screenshots show synthetic records. Use the **System status** page to enter the optional local API token when configured.
+Open [localhost:4173](http://127.0.0.1:4173). [Bash setup, optional console panels, and verification commands](docs/development/quickstart.md)
 
-## Selected benchmark results
+## Repository structure
 
-| Dataset and protocol | Average precision |
-|---|---|
-| Elliptic, frozen strict prospective transaction task | Logistic regression 0.091, GCN 0.077, temporal GNN 0.060 |
-| Elliptic, retrospective transaction task | XGBoost 0.809 with wider feature availability |
-| IBM AML HI-Small, simulated chronological transactions | History MLP 0.01383, XGBoost 0.01352, prevalence 0.00177 |
-| T-Finance, static account anomalies | XGBoost 0.82505, GAT 0.81834 |
-| T-Social, static node anomalies | GraphSAGE 0.17690 in one seed, logistic regression 0.07283 |
-| Elliptic++, chronological wallet observations | Temporal GraphSAGE 0.55557, static relational GraphSAGE 0.55062 |
+```text
+argus/          Data adapters, graph construction, training, and evaluation
+api/            FastAPI scoring and investigation endpoints
+frontend/       React investigation console
+configs/        Reproducible experiment configurations
+scripts/        Dataset, benchmark, and release tooling
+tests/          Unit, integration, leakage, and model tests
+docs/
+  research/     Protocols, results, and reproduction guides
+  audits/       Dataset validation, privacy, leakage, and release evidence
+  development/  Architecture, setup, and project status
+```
 
-Each result belongs to its stated task and feature protocol. Elliptic++ shares the original Elliptic transaction graph. IBM AML labels come from a simulator. Seed spread limits the temporal conclusion on the wallet task. [Aggregate benchmark data](docs/research/benchmark_summary.json) · [Research report](docs/research/report.md) · [Leakage audit](docs/audits/temporal_leakage.md)
+## Research documentation
 
-## Research data and release limits
+[Documentation index](docs/README.md) · [Research report](docs/research/report.md) · [Reproduction guide](docs/research/reproduction.md) · [Model card](docs/research/model_card.md) · [Release manifest](RELEASE_MANIFEST.json)
 
-The preview includes source, fixture tooling, configurations, aggregate results, and synthetic screenshots. Obtain real datasets through their publishers and keep raw records, derived records, trained artifacts, and investigation logs in local ignored directories. New final scoring of the original Elliptic holdout is locked.
+## Known limitations
 
-The investigation console supports local Elliptic transaction review, IBM CSV/Parquet batch review, and historical Elliptic++ wallet lookups from validated artifacts. Docker runtime, current online advisory coverage, and real DGraph-Fin validation remain outstanding.
+- Results apply to their recorded tasks and splits. Elliptic++ shares the Elliptic transaction graph, and IBM AML uses simulated labels.
+- The console is a loopback research application. Its scores require human interpretation.
+- Docker runtime validation, the current online dependency vulnerability audit, and real DGraph-Fin validation remain outstanding.
 
-[Research reproduction](docs/research/reproduction.md) · [Dataset access and licensing](docs/research/datasets.md) · [Model card](docs/research/model_card.md) · [Ethics and limitations](docs/research/ethics_and_limitations.md) · [Security](SECURITY.md) · [Release audit](docs/audits/release_readiness.md)
+[Ethics and limitations](docs/research/ethics_and_limitations.md) · [Security](SECURITY.md) · [Release audit](docs/audits/release_readiness.md)
 
-The project code is available under [MIT](LICENSE). Cite the preview using [CITATION.cff](CITATION.cff).
+## License and citation
+
+ARGUS code is licensed under [MIT](LICENSE). Publisher datasets retain their own terms. Cite this research preview using [CITATION.cff](CITATION.cff).
